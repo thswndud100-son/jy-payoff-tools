@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multi-Card Credit Card Payoff Calculator — Snowball vs Avalanche | JY Payoff</title>
+<meta name="description" content="Free multi-card debt payoff calculator for up to 10 credit cards. Compare Snowball, Avalanche, and minimum-only plans, see interest saved and payoff dates, and download a monthly schedule as CSV.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="canonical" href="https://payoff.jyplaygame.com/credit-card-payoff.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JY Payoff">
+<meta property="og:title" content="Multi-Card Credit Card Payoff Calculator — Snowball vs Avalanche">
+<meta property="og:description" content="Compare Snowball, Avalanche, and minimum-only credit card payoff plans side by side with a monthly schedule and CSV export.">
+<meta property="og:url" content="https://payoff.jyplaygame.com/credit-card-payoff.html">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230f766e'/%3E%3Cpath d='M20 17h14c8 0 13 4.5 13 11.5S42 40 34 40h-6v9h-8V17zm8 7v9h6c3.4 0 5-1.5 5-4.5S37.4 24 34 24h-6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./assets/styles.css">
+<meta name="google-adsense-account" content="ca-pub-4484121394056624">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4484121394056624" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://payoff.jyplaygame.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Multi-Card Credit Card Payoff Calculator", "item": "https://payoff.jyplaygame.com/credit-card-payoff.html"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "Is the Avalanche or Snowball method better?", "acceptedAnswer": {"@type": "Answer", "text": "Avalanche targets the highest APR first and usually results in the least total interest. Snowball targets the smallest balance first and can produce a quicker first payoff, which may help some people stay motivated. The calculator shows both costs and timelines side by side so you can weigh the difference."}},
+    {"@type": "Question", "name": "How does this calculator determine the minimum payment?", "acceptedAnswer": {"@type": "Answer", "text": "For each card, the minimum payment is modeled as the greater of $25 or the card's minimum percentage of its current balance, capped at the balance plus accrued interest. Real card minimums vary by issuer and may include fees or past-due amounts, so check your statement."}},
+    {"@type": "Question", "name": "What happens to my payment when one card is paid off?", "acceptedAnswer": {"@type": "Answer", "text": "Under Snowball and Avalanche, the monthly budget stays at your starting minimum payments plus the extra payment you enter. When a card is paid off, its payment is redirected to the next target in your chosen order. Under minimum-only, each card is paid at its own minimum and payments drop as balances fall."}},
+    {"@type": "Question", "name": "Why does the calculator say my minimum payment will never pay off the debt?", "acceptedAnswer": {"@type": "Answer", "text": "If a card's minimum payment is not large enough to cover its monthly interest, the balance can stay flat or grow. The model stops after 100 years and reports the plan as not paid off. Paying anything extra toward the highest-rate card can usually break that cycle."}},
+    {"@type": "Question", "name": "Can I download the payoff schedule?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Choose Snowball, Avalanche, or Minimum only in the monthly schedule section and select Download CSV to save that plan's monthly payment, interest, principal, and remaining balance."}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./index.html" aria-label="JY Payoff home">
+      <span class="brand-mark" aria-hidden="true">JY</span>
+      <span>Payoff &amp; Retirement<small>by JYPLAYGAME</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="./index.html">Home</a>
+      <a href="./401k-calculator.html">401(k)</a>
+      <a href="./roth-ira-calculator.html">Roth IRA</a>
+      <a href="./credit-card-payoff.html" aria-current="page">Debt payoff</a>
+      <a href="./heloc-calculator.html">HELOC</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="container tool-shell">
+  <div class="tool-head">
+    <h1>Multi-Card Credit Card Payoff Calculator</h1>
+    <p class="lede">Add up to 10 cards and compare Snowball, Avalanche, and minimum-only plans. See total interest, payoff timing, and a monthly schedule you can download.</p>
+    <div class="meta-row">
+      <span class="pill">Up to 10 cards</span>
+      <span class="pill ok">CSV download</span>
+      <span class="reviewed">Last reviewed: December 2026</span>
+    </div>
+  </div>
+  <p class="trust-line">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-2.9 8.1-7 10-4.1-1.9-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+    <span><strong>100% private — all calculations run in your browser, nothing leaves your device.</strong></span>
+  </p>
+
+  <div class="tool-layout">
+    <section class="panel" aria-label="Credit card inputs">
+      <div class="panel-head"><h2>Your credit cards</h2><span class="pill" id="cardCount">3 / 10</span></div>
+      <div class="card-list" id="cardList"></div>
+      <button type="button" class="btn btn-secondary btn-sm" id="addCardBtn" style="margin-top:10px;width:100%">+ Add another card</button>
+      <p class="note" style="margin-top:6px">Minimum payment modeled as the greater of $25 or the card's minimum percentage of balance.</p>
+
+      <div class="divider"></div>
+      <div class="field">
+        <label for="extraPayment">Extra monthly payment <span class="hint">on top of minimums</span></label>
+        <div class="input-wrap has-prefix"><span class="prefix">$</span><input id="extraPayment" type="number" min="0" step="25" value="200" inputmode="decimal"></div>
+      </div>
+      <p class="note">The same extra amount is added to the starting minimum payments to form a fixed monthly budget for Snowball and Avalanche.</p>
+      <div id="cardNote" class="note warn" style="margin-top:12px" hidden></div>
+    </section>
+
+    <section class="result-column" aria-label="Debt payoff results">
+      <div id="debtInsight" class="note ok" role="status"></div>
+      <div class="result-hero">
+        <div class="label" id="debtHeroLabel">Interest saved with Avalanche vs minimum-only</div>
+        <div class="big" id="debtSaved" data-testid="debt-interest-saved">$0</div>
+        <div class="sub" id="debtSub"></div>
+        <div class="hero-pills" id="debtPills"></div>
+      </div>
+
+      <div class="comparison-grid" id="comparisonGrid" aria-label="Strategy comparison"></div>
+
+      <div class="chart-card">
+        <div class="chart-head">
+          <div><h2>Balance over time</h2><p class="chart-sub">Total remaining balance by month under each strategy</p></div>
+        </div>
+        <div id="debtChart" class="chart" role="img" aria-label="Line chart of remaining credit card balance over time under Snowball, Avalanche, and minimum-only strategies"></div>
+        <div class="legend" aria-hidden="true">
+          <span><i style="background:#0f766e"></i>Avalanche</span>
+          <span><i style="background:#2563eb"></i>Snowball</span>
+          <span><i style="background:#94a3b8"></i>Minimum only</span>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <div class="table-head">
+          <div><h2>Monthly payoff schedule</h2><p class="table-sub" id="scheduleSub">Avalanche plan</p></div>
+          <button type="button" class="btn btn-secondary btn-sm" id="downloadCsvBtn">Download CSV</button>
+        </div>
+        <div class="strategy-tabs" role="group" aria-label="Choose strategy for monthly schedule">
+          <button type="button" class="strategy-tab" data-strat="avalanche" aria-pressed="true">Avalanche</button>
+          <button type="button" class="strategy-tab" data-strat="snowball" aria-pressed="false">Snowball</button>
+          <button type="button" class="strategy-tab" data-strat="minimum" aria-pressed="false">Minimum only</button>
+        </div>
+        <div class="table-wrap scroll-y" style="margin-top:10px">
+          <table>
+            <thead><tr><th>Month</th><th>Payment</th><th>Interest</th><th>Principal</th><th>Remaining balance</th></tr></thead>
+            <tbody id="scheduleBody"></tbody>
+          </table>
+        </div>
+        <div class="table-note" style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
+          <span id="scheduleNote"></span>
+          <button type="button" class="btn btn-secondary btn-sm" id="showAllBtn" hidden>Show all months</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="section guide">
+    <div class="guide-grid">
+      <article class="prose">
+        <h2>How the multi-card payoff calculator works</h2>
+        <p>Paying several credit cards at once is a budgeting problem and an ordering problem. Your monthly budget pays every card's minimum first. Any money left over goes toward one target card. The three strategies differ only in how they choose that target and what happens after a card is paid off.</p>
+
+        <h3>The three strategies</h3>
+        <ul>
+          <li><strong>Avalanche:</strong> targets the card with the highest APR first. Because interest is charged monthly on the remaining balance, attacking the most expensive balance usually saves the most interest and gets you debt-free soonest.</li>
+          <li><strong>Snowball:</strong> targets the card with the smallest balance first, regardless of APR. Seeing a balance reach zero sooner can provide momentum, though you may pay more total interest.</li>
+          <li><strong>Minimum only:</strong> pays each card's required minimum and nothing extra. When one card is paid off, its payment disappears instead of moving to another card. This is the costliest baseline in most cases.</li>
+        </ul>
+
+        <h3>Formulas and timing</h3>
+        <p>Each month, interest is calculated first, then payments are applied. The calculator uses these simplified rules:</p>
+        <div class="formula">Monthly interest = Balance × (APR ÷ 100) ÷ 12<br>Minimum payment = min(Balance, max($25, Balance × Minimum %))</div>
+        <p>For Snowball and Avalanche, the monthly budget is the sum of all starting minimum payments plus your extra monthly payment. The budget stays fixed while balances remain, except in the final month when the remaining debt is smaller. Under minimum-only, the budget is simply that month's sum of minimums.</p>
+
+        <h3>What the comparison shows</h3>
+        <p>The side-by-side cards report total interest, total paid, time to payoff, and interest saved relative to minimum-only. The curve chart shows how quickly the total balance falls under each plan. The schedule table and CSV download list monthly payment, interest, principal, and remaining balance for the selected strategy. Months are numbered from your next payment; the projected payoff date adds that many months to today's date.</p>
+
+        <h3>What the model leaves out</h3>
+        <p>The calculator assumes no new purchases, a fixed APR per card, no annual or late fees, and no balance transfers. Real issuers may set minimums differently, apply payments to interest and principal in a particular order, or change rates. This is an educational planning estimate, not a debt-management offer or credit counseling service.</p>
+
+        <h3>Common mistakes to avoid</h3>
+        <ul>
+          <li><strong>Making minimum payments only.</strong> A minimum based on 1–2% of the balance can take decades to clear and may not cover monthly interest.</li>
+          <li><strong>Choosing a strategy by habit.</strong> Compare the actual interest difference. If Snowball costs only a little more, its motivation benefit may be worth it to you.</li>
+          <li><strong>Adding new charges.</strong> A payoff plan works only if the balances stop growing. Keep cards out of rotation while paying them down.</li>
+          <li><strong>Raiding savings for a small interest gain.</strong> Keep a small emergency buffer before sending every spare dollar to cards, so an unexpected bill does not go back onto a card.</li>
+        </ul>
+
+        <h2>Frequently asked questions</h2>
+        <div class="faq">
+          <details open><summary>Is the Avalanche or Snowball method better?</summary><div class="faq-a"><p>Avalanche targets the highest APR first and usually results in the least total interest. Snowball targets the smallest balance first and can produce a quicker first payoff, which may help some people stay motivated. The calculator shows both costs and timelines side by side so you can weigh the difference.</p></div></details>
+          <details><summary>How does this calculator determine the minimum payment?</summary><div class="faq-a"><p>For each card, the minimum payment is modeled as the greater of $25 or the card's minimum percentage of its current balance, capped at the balance plus accrued interest. Real card minimums vary by issuer and may include fees or past-due amounts, so check your statement.</p></div></details>
+          <details><summary>What happens to my payment when one card is paid off?</summary><div class="faq-a"><p>Under Snowball and Avalanche, the monthly budget stays at your starting minimum payments plus the extra payment you enter. When a card is paid off, its payment is redirected to the next target in your chosen order. Under minimum-only, each card is paid at its own minimum and payments drop as balances fall.</p></div></details>
+          <details><summary>Why does the calculator say my minimum payment will never pay off the debt?</summary><div class="faq-a"><p>If a card's minimum payment is not large enough to cover its monthly interest, the balance can stay flat or grow. The model stops after 100 years and reports the plan as not paid off. Paying anything extra toward the highest-rate card can usually break that cycle.</p></div></details>
+          <details><summary>Can I download the payoff schedule?</summary><div class="faq-a"><p>Yes. Choose Snowball, Avalanche, or Minimum only in the monthly schedule section and select Download CSV to save that plan's monthly payment, interest, principal, and remaining balance.</p></div></details>
+        </div>
+
+        <p class="disclaimer"><strong>Educational estimate, not financial advice.</strong> Results assume fixed APRs, no new charges, no fees, and the simplified minimum-payment formula described above. Your actual payoff may differ. If you are struggling with debt, consider a nonprofit credit counselor certified by a recognized agency or contact your card issuers directly to discuss hardship options.</p>
+        <ul class="sources">
+          <li>Consumer Financial Protection Bureau: <a href="https://www.consumerfinance.gov/consumer-tools/credit-cards/" target="_blank" rel="noopener">Credit cards — tools and resources</a></li>
+          <li>Consumer Financial Protection Bureau: <a href="https://www.consumerfinance.gov/consumer-tools/debt-collection/" target="_blank" rel="noopener">Debt collection — consumer guides</a></li>
+        </ul>
+      </article>
+      <aside class="guide-aside" aria-label="Related tools">
+        <div class="aside-card">
+          <div class="mini-label">Monthly interest formula</div>
+          <div class="mini-stat">APR ÷ 12</div>
+          <p class="note" style="margin:4px 0 0">Every extra dollar toward the highest-APR card stops interest from compounding on that card.</p>
+        </div>
+        <div class="aside-card">
+          <h3>Related calculators</h3>
+          <ul>
+            <li><a href="./401k-calculator.html">2027 401(k) &amp; employer match</a></li>
+            <li><a href="./roth-ira-calculator.html">Roth IRA growth &amp; tax-free advantage</a></li>
+            <li><a href="./heloc-calculator.html">HELOC draw &amp; repayment stress test</a></li>
+          </ul>
+        </div>
+        <div class="aside-card dark">
+          <h3>Your data stays here</h3>
+          <p>100% private — all calculations run in your browser, nothing leaves your device.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">JY</span><span>Payoff &amp; Retirement<small>by JYPLAYGAME</small></span></a>
+      <p>Free, private US finance calculators with visible assumptions and 2027 official limits. Operated by JYPLAYGAME.</p>
+      <p style="font-size:.78rem">100% private — all calculations run in your browser, nothing leaves your device.</p>
+    </div>
+    <div class="footer-links" aria-label="Footer links">
+      <a href="./401k-calculator.html">401(k) calculator</a>
+      <a href="./roth-ira-calculator.html">Roth IRA calculator</a>
+      <a href="./credit-card-payoff.html">Debt payoff calculator</a>
+      <a href="./heloc-calculator.html">HELOC calculator</a>
+      <a href="./about.html">About</a>
+      <a href="./privacy.html">Privacy</a>
+      <a href="./terms.html">Terms</a>
+      <a href="./contact.html">Contact</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span data-year>2026</span> JY Payoff · Operated by JYPLAYGAME</span>
+    <span>Educational estimates only · Not financial advice</span>
+  </div>
+</footer>
+
+<script src="./assets/site.js"></script>
+<script>
+(function () {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const MAX_CARDS = 10, MAX_MONTHS = 1200, MIN_FLOOR = 25;
+  let nextId = 1;
+  let cards = [
+    { id: nextId++, name: "Visa card", balance: 4200, apr: 22.99, minPct: 2.0 },
+    { id: nextId++, name: "Store card", balance: 1800, apr: 26.99, minPct: 2.5 },
+    { id: nextId++, name: "Card C", balance: 6500, apr: 16.49, minPct: 1.5 }
+  ];
+  let selectedStrategy = "avalanche";
+  let showAllRows = false;
+
+  function calcMinPayment(card) {
+    return Math.min(card.balance, Math.max(MIN_FLOOR, card.balance * card.minPct / 100));
+  }
+
+  function simulate(inputCards, strategy, extra) {
+    const base = inputCards.filter(c => c.balance > 0.005).map(c => ({
+      id: c.id, name: c.name || "Card", balance: c.balance, apr: Math.max(0, c.apr), minPct: Math.max(0, c.minPct)
+    }));
+    if (!base.length) {
+      return { key: strategy, name: strategyName(strategy), paidOff: true, months: 0, totalInterest: 0, totalPaid: 0, schedule: [], cards: [] };
+    }
+    let order;
+    if (strategy === "snowball") order = base.slice().sort((a, b) => a.balance - b.balance || b.apr - a.apr);
+    else if (strategy === "avalanche") order = base.slice().sort((a, b) => b.apr - a.apr || a.balance - b.balance);
+    else order = base.slice();
+    const orderIds = order.map(c => c.id);
+    const fixedBudget = base.reduce((sum, c) => sum + calcMinPayment(c), 0) + (strategy === "minimum" ? 0 : Math.max(0, extra));
+    let totalInterest = 0, totalPaid = 0, months = 0;
+    const schedule = [];
+    let remaining = base.reduce((s, c) => s + c.balance, 0);
+    while (remaining > 0.01 && months < MAX_MONTHS) {
+      months++;
+      const opening = new Map(base.map(c => [c.id, c.balance]));
+      let monthInterest = 0;
+      base.forEach(function (c) {
+        if (c.balance <= 0.005) return;
+        const int = c.balance * (c.apr / 1200);
+        c.balance += int;
+        c.interestThisMonth = int;
+        monthInterest += int;
+      });
+      const mins = new Map();
+      let sumMins = 0;
+      base.forEach(function (c) {
+        if (c.balance <= 0.005) { mins.set(c.id, 0); return; }
+        const ob = opening.get(c.id) || 0;
+        const req = Math.min(c.balance, Math.min(ob, Math.max(MIN_FLOOR, ob * c.minPct / 100)));
+        const pay = Math.min(c.balance, req);
+        mins.set(c.id, pay);
+        sumMins += pay;
+      });
+      let pool = strategy === "minimum" ? sumMins : Math.max(fixedBudget, 0);
+      // If budget is somehow less than required minimums, pay obligations in order until the pool runs out.
+      let monthPaid = 0;
+      for (const c of base) {
+        if (c.balance <= 0.005) continue;
+        const want = mins.get(c.id) || 0;
+        const pay = Math.min(want, pool, c.balance);
+        c.balance -= pay; pool -= pay; monthPaid += pay;
+        if (pool <= 1e-9) break;
+      }
+      if (strategy !== "minimum" && pool > 1e-9) {
+        for (const id of orderIds) {
+          const c = base.find(x => x.id === id);
+          if (!c || c.balance <= 0.005) continue;
+          const pay = Math.min(pool, c.balance);
+          c.balance -= pay; pool -= pay; monthPaid += pay;
+          if (pool <= 1e-9) break;
+        }
+      }
+      remaining = base.reduce((s, c) => s + Math.max(0, c.balance), 0);
+      const principal = monthPaid - monthInterest;
+      totalInterest += monthInterest; totalPaid += monthPaid;
+      schedule.push({ month: months, payment: monthPaid, interest: monthInterest, principal: principal, remaining: remaining });
+      if (monthPaid <= 0.005 && monthInterest <= 0) break;
+    }
+    const paidOff = remaining <= 0.02 && months < MAX_MONTHS;
+    return { key: strategy, name: strategyName(strategy), paidOff, months, totalInterest, totalPaid, schedule, cards: base.map(c => ({ name: c.name, balance: Math.max(0, c.balance) })) };
+  }
+  function strategyName(k) { return k === "avalanche" ? "Avalanche" : k === "snowball" ? "Snowball" : "Minimum only"; }
+  function fmtMonths(m, paidOff) {
+    if (!paidOff) return "Not paid off";
+    if (m <= 0) return "0 mo";
+    const y = Math.floor(m / 12), rem = m % 12;
+    if (y && rem) return y + " yr " + rem + " mo";
+    if (y) return y + " yr";
+    return rem + " mo";
+  }
+  function payoffDate(m, paidOff) {
+    if (!paidOff || m <= 0) return "—";
+    const d = new Date();
+    d.setDate(1);
+    d.setMonth(d.getMonth() + m);
+    return new Intl.DateTimeFormat("en-US", { month: "short", year: "numeric" }).format(d);
+  }
+
+  function renderCards() {
+    $("cardList").innerHTML = cards.map(function (c, i) {
+      return '<div class="debt-row" data-id="' + c.id + '">' +
+        '<div class="debt-row-head"><span class="debt-num">Card ' + (i + 1) + '</span>' +
+        '<button type="button" class="remove-btn" data-remove="' + c.id + '"' + (cards.length <= 1 ? ' disabled' : '') + '>Remove</button></div>' +
+        '<div class="debt-fields">' +
+        '<div class="debt-name-field"><label>Card name</label><input data-field="name" type="text" maxlength="30" value="' + JY.esc(c.name) + '" aria-label="Card ' + (i + 1) + ' name"></div>' +
+        '<div><label>Balance $</label><input data-field="balance" type="number" min="0" step="100" value="' + c.balance + '" inputmode="decimal" aria-label="Card ' + (i + 1) + ' balance"></div>' +
+        '<div><label>APR %</label><input data-field="apr" type="number" min="0" max="100" step="0.01" value="' + c.apr + '" inputmode="decimal" aria-label="Card ' + (i + 1) + ' APR"></div>' +
+        '<div><label>Min %</label><input data-field="minPct" type="number" min="0.1" max="100" step="0.1" value="' + c.minPct + '" inputmode="decimal" aria-label="Card ' + (i + 1) + ' minimum payment percent"></div>' +
+        '</div></div>';
+    }).join("");
+    $("cardCount").textContent = cards.length + " / " + MAX_CARDS;
+    $("addCardBtn").disabled = cards.length >= MAX_CARDS;
+    $("addCardBtn").textContent = cards.length >= MAX_CARDS ? "Maximum of 10 cards reached" : "+ Add another card";
+  }
+
+  function recalc() {
+    const extra = Math.max(0, JY.num($("extraPayment").value, 0));
+    const valid = cards.filter(c => c.balance > 0.005);
+    $("cardNote").hidden = valid.length > 0;
+    if (!valid.length) $("cardNote").textContent = "Enter a balance greater than $0 on at least one card to see a payoff plan.";
+
+    const minR = simulate(cards, "minimum", 0);
+    const snowR = simulate(cards, "snowball", extra);
+    const avaR = simulate(cards, "avalanche", extra);
+    const results = { minimum: minR, snowball: snowR, avalanche: avaR };
+    const bestKey = !avaR.paidOff && !snowR.paidOff ? null : (!avaR.paidOff ? "snowball" : !snowR.paidOff ? "avalanche" : (avaR.totalInterest <= snowR.totalInterest ? "avalanche" : "snowball"));
+    const best = bestKey ? results[bestKey] : minR;
+    const minBudget = valid.reduce((s, c) => s + Math.min(c.balance, Math.max(MIN_FLOOR, c.balance * c.minPct / 100)), 0);
+    const budget = minBudget + extra;
+
+    // Hero
+    const comparable = minR.paidOff && best.paidOff;
+    const saving = best.paidOff ? Math.max(0, minR.totalInterest - best.totalInterest) : 0;
+    $("debtHeroLabel").textContent = bestKey ? (comparable ? "Interest saved with " + best.name + " vs minimum-only" : "Interest avoided vs minimum-only (first 100 years)") : "Payoff not reached within 100 years";
+    $("debtSaved").textContent = bestKey ? JY.fmtUSD(saving) : "—";
+    $("debtSub").textContent = bestKey
+      ? best.name + " pays off in " + fmtMonths(best.months, true) + " (by " + payoffDate(best.months, true) + ") with " + JY.fmtUSD(best.totalInterest) + " total interest."
+      : "The minimum payments shown do not clear the balances within 100 years. Try a larger extra monthly payment.";
+    $("debtPills").innerHTML = "<span>Monthly budget " + JY.fmtUSD(budget) + "</span><span>Total debt " + JY.fmtUSD(valid.reduce((s, c) => s + c.balance, 0)) + "</span>" + (bestKey ? "<span>Total paid " + JY.fmtUSD(best.totalPaid) + "</span>" : "");
+
+    // Comparison cards
+    const stratOrder = ["minimum", "snowball", "avalanche"];
+    $("comparisonGrid").innerHTML = stratOrder.map(function (k) {
+      const r = results[k];
+      const isBest = k === bestKey;
+      const saved = r.paidOff ? Math.max(0, minR.totalInterest - r.totalInterest) : null;
+      const savedText = k === "minimum"
+        ? (r.paidOff ? "Baseline plan" : "Baseline — not paid off in 100 yrs")
+        : saved === null ? "Not paid off within 100 yrs"
+        : (minR.paidOff ? "Saves " + JY.fmtUSD(saved) + " vs minimum" : "Avoids " + JY.fmtUSD(saved) + " in first 100 yrs vs minimum");
+      const monthText = r.paidOff ? fmtMonths(r.months, true) + " · " + payoffDate(r.months, true) : "Not paid off within 100 yrs";
+      return '<div class="compare-card' + (isBest ? ' best' : '') + '" data-strategy="' + k + '">' +
+        '<div class="name">' + r.name + (isBest ? ' <span class="badge-best">Lowest interest</span>' : '') + '</div>' +
+        '<div class="total" data-testid="' + k + '-interest">' + JY.fmtUSD(r.totalInterest) + '</div>' +
+        '<div class="desc">total interest · ' + monthText + '</div>' +
+        '<div class="desc">Total paid: ' + JY.fmtUSD(r.totalPaid) + '</div>' +
+        '<div class="save">' + savedText + '</div></div>';
+    }).join("");
+
+    // Insight
+    const insight = $("debtInsight");
+    insight.className = "note";
+    if (!valid.length) {
+      insight.classList.add("warn");
+      insight.textContent = "Add at least one card with a balance to compare payoff plans.";
+    } else if (!minR.paidOff) {
+      insight.classList.add("warn");
+      insight.textContent = "With minimum payments alone, the balances are not paid off within 100 years. Adding " + JY.fmtUSD(extra) + " per month changes the outcome: " + (bestKey ? best.name + " finishes in " + fmtMonths(best.months, true) + " and avoids " + JY.fmtUSD(saving) + " of interest compared with the 100-year minimum-only path." : "even with the extra payment, the plan does not finish within 100 years.");
+    } else if (bestKey && saving > 0.5) {
+      insight.classList.add("ok");
+      insight.textContent = "Your monthly budget is " + JY.fmtUSD(budget) + " (" + JY.fmtUSD(minBudget) + " in minimums + " + JY.fmtUSD(extra) + " extra). " + best.name + " saves " + JY.fmtUSD(saving) + " in interest and finishes " + fmtMonths(Math.max(0, minR.months - best.months), true) + " sooner than minimum-only.";
+    } else if (bestKey) {
+      insight.classList.add("ok");
+      insight.textContent = "Your monthly budget is " + JY.fmtUSD(budget) + ". All plans produce a similar interest cost here; Snowball and Avalanche finish in " + fmtMonths(best.months, true) + ".";
+    } else {
+      insight.classList.add("warn");
+      insight.textContent = "The selected payments do not pay off all balances within 100 years. Try increasing the extra monthly payment.";
+    }
+
+    // Chart
+    const maxLen = Math.max(minR.schedule.length, snowR.schedule.length, avaR.schedule.length, 1);
+    const xMax = Math.max(maxLen, 1);
+    const xTicks = [];
+    const tickCount = 4;
+    for (let i = 0; i <= tickCount; i++) {
+      const x = Math.round(xMax * i / tickCount);
+      xTicks.push({ x: x, label: x === 0 ? "Now" : x + " mo" });
+    }
+    function pointsFor(r) {
+      const pts = [{ x: 0, y: valid.reduce((s, c) => s + c.balance, 0) }];
+      r.schedule.forEach(function (row) { pts.push({ x: row.month, y: Math.max(0, row.remaining) }); });
+      return pts;
+    }
+    JY.lineChart($("debtChart"), {
+      xMax: xMax,
+      xTicks: xTicks,
+      ariaLabel: "Remaining credit card balance by month for Avalanche, Snowball, and minimum-only plans",
+      series: [
+        { name: "Minimum only", color: "#94a3b8", points: pointsFor(minR) },
+        { name: "Snowball", color: "#2563eb", points: pointsFor(snowR) },
+        { name: "Avalanche", color: "#0f766e", points: pointsFor(avaR) }
+      ]
+    });
+
+    window.__jyDebt = { selected: selectedStrategy, results: results, bestKey: bestKey };
+    renderSchedule();
+  }
+
+  function renderSchedule() {
+    const results = (window.__jyDebt && window.__jyDebt.results) || null;
+    const r = results ? results[selectedStrategy] : null;
+    document.querySelectorAll(".strategy-tab").forEach(function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-strat") === selectedStrategy ? "true" : "false");
+    });
+    $("scheduleSub").textContent = strategyName(selectedStrategy) + " plan · " + (r ? (r.paidOff ? fmtMonths(r.months, true) + " · " + r.schedule.length + " payments" : "not paid off") : "");
+    if (!r || !r.schedule.length) {
+      $("scheduleBody").innerHTML = '<tr><td colspan="5">No payments to show. Add a card balance to generate a schedule.</td></tr>';
+      $("scheduleNote").textContent = "Monthly rows start with next month's payment.";
+      $("showAllBtn").hidden = true;
+      return;
+    }
+    const limit = showAllRows ? r.schedule.length : Math.min(60, r.schedule.length);
+    $("scheduleBody").innerHTML = r.schedule.slice(0, limit).map(function (row) {
+      return "<tr><td>" + row.month + "</td><td>" + JY.fmtUSD2(row.payment) + "</td><td>" + JY.fmtUSD2(row.interest) + "</td><td>" + JY.fmtUSD2(Math.max(0, row.principal)) + "</td><td class=\"strong\">" + JY.fmtUSD2(Math.max(0, row.remaining)) + "</td></tr>";
+    }).join("");
+    $("scheduleNote").textContent = r.schedule.length > 60
+      ? "Showing " + limit + " of " + r.schedule.length + " months. CSV includes every month."
+      : "All " + r.schedule.length + " monthly payments shown. CSV includes every month.";
+    $("showAllBtn").hidden = r.schedule.length <= 60;
+    $("showAllBtn").textContent = showAllRows ? "Show first 60 months" : "Show all " + r.schedule.length + " months";
+  }
+
+  $("cardList").addEventListener("input", function (e) {
+    const row = e.target.closest(".debt-row");
+    if (!row) return;
+    const id = Number(row.getAttribute("data-id"));
+    const card = cards.find(c => c.id === id);
+    if (!card) return;
+    const field = e.target.getAttribute("data-field");
+    if (field === "name") card.name = e.target.value;
+    else if (field === "balance") card.balance = Math.max(0, JY.num(e.target.value, 0));
+    else if (field === "apr") card.apr = JY.clamp(JY.num(e.target.value, 0), 0, 100);
+    else if (field === "minPct") card.minPct = JY.clamp(JY.num(e.target.value, 0), 0, 100);
+    recalc();
+  });
+  $("cardList").addEventListener("click", function (e) {
+    const btn = e.target.closest("[data-remove]");
+    if (!btn || cards.length <= 1) return;
+    const id = Number(btn.getAttribute("data-remove"));
+    cards = cards.filter(c => c.id !== id);
+    renderCards();
+    recalc();
+  });
+  $("addCardBtn").addEventListener("click", function () {
+    if (cards.length >= MAX_CARDS) return;
+    cards.push({ id: nextId++, name: "Card " + (cards.length + 1), balance: 1000, apr: 19.99, minPct: 2.0 });
+    renderCards();
+    recalc();
+    const rows = $("cardList").querySelectorAll(".debt-row");
+    const last = rows[rows.length - 1];
+    if (last) {
+      const nameInput = last.querySelector('input[data-field="name"]');
+      if (nameInput) nameInput.focus();
+    }
+  });
+  $("extraPayment").addEventListener("input", recalc);
+  document.querySelectorAll(".strategy-tab").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      selectedStrategy = btn.getAttribute("data-strat");
+      showAllRows = false;
+      renderSchedule();
+    });
+  });
+  $("showAllBtn").addEventListener("click", function () {
+    showAllRows = !showAllRows;
+    renderSchedule();
+  });
+  $("downloadCsvBtn").addEventListener("click", function () {
+    const results = window.__jyDebt && window.__jyDebt.results;
+    if (!results) return;
+    const r = results[selectedStrategy];
+    const rows = [["Month", "Payment", "Interest", "Principal", "Remaining Balance"]];
+    r.schedule.forEach(function (row) {
+      rows.push([row.month, row.payment.toFixed(2), row.interest.toFixed(2), Math.max(0, row.principal).toFixed(2), Math.max(0, row.remaining).toFixed(2)]);
+    });
+    JY.downloadCSV("jy-payoff-" + selectedStrategy + ".csv", rows);
+  });
+
+  renderCards();
+  recalc();
+})();
+</script>
+</body>
+</html>

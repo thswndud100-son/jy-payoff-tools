@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 401(k) &amp; Employer Match Calculator | JY Payoff</title>
+<meta name="description" content="Free 2027 401(k) calculator with employer match and year-by-year growth projection. Uses official IRS limits: $25,500 deferral, $8,500 catch-up at 50+, $11,750 at ages 60–63. Private, no sign-up.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="canonical" href="https://payoff.jyplaygame.com/401k-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JY Payoff">
+<meta property="og:title" content="2027 401(k) &amp; Employer Match Calculator">
+<meta property="og:description" content="See whether you are capturing your full 401(k) match and project your balance with 2027 IRS limits.">
+<meta property="og:url" content="https://payoff.jyplaygame.com/401k-calculator.html">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230f766e'/%3E%3Cpath d='M20 17h14c8 0 13 4.5 13 11.5S42 40 34 40h-6v9h-8V17zm8 7v9h6c3.4 0 5-1.5 5-4.5S37.4 24 34 24h-6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./assets/styles.css">
+<meta name="google-adsense-account" content="ca-pub-4484121394056624">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4484121394056624" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://payoff.jyplaygame.com/"},
+    {"@type": "ListItem", "position": 2, "name": "401(k) & Employer Match Calculator", "item": "https://payoff.jyplaygame.com/401k-calculator.html"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What is the 2027 401(k) contribution limit?", "acceptedAnswer": {"@type": "Answer", "text": "For 2027, the employee elective deferral limit is $25,500. Workers age 50 and older can add an $8,500 catch-up contribution for a total of $34,000. Workers who reach age 60, 61, 62, or 63 during 2027 can add an $11,750 catch-up for a total of $37,250. These amounts are from IRS News Release IR-2026-136 and Notice 2026-66."}},
+    {"@type": "Question", "name": "How much do I need to contribute to get the full employer match?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on your plan formula. If your employer matches 50% of the first 6% of salary, you need to contribute at least 6% of each paycheck to capture the full match. Enter your employer's match rate and match cap above to see whether your current contribution percentage is enough."}},
+    {"@type": "Question", "name": "Does this calculator include catch-up contributions?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The calculator applies the standard $25,500 limit under age 50, the $25,500 plus $8,500 catch-up limit for ages 50 and older, and the $25,500 plus $11,750 super catch-up limit for ages 60 through 63, based on your age in each projection year."}},
+    {"@type": "Question", "name": "Does employer match count toward the 401(k) contribution limit?", "acceptedAnswer": {"@type": "Answer", "text": "Employer match does not count toward the employee elective deferral limit, but it does count toward the overall annual additions limit under IRC section 415(c), which the IRS set at $75,000 for 2027. Catch-up contributions are not counted toward that overall limit. The calculator caps annual additions at $75,000 and adds catch-up on top."}},
+    {"@type": "Question", "name": "Why might my projected balance differ from my plan provider's estimate?", "acceptedAnswer": {"@type": "Answer", "text": "This tool assumes a constant annual return, contributions added at the end of each year, steady salary growth, and 2027 contribution limits held constant. Real markets fluctuate, future IRS limits may rise, and fees, taxes, vesting schedules, and mid-year contribution timing are not modeled."}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./index.html" aria-label="JY Payoff home">
+      <span class="brand-mark" aria-hidden="true">JY</span>
+      <span>Payoff &amp; Retirement<small>by JYPLAYGAME</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="./index.html">Home</a>
+      <a href="./401k-calculator.html" aria-current="page">401(k)</a>
+      <a href="./roth-ira-calculator.html">Roth IRA</a>
+      <a href="./credit-card-payoff.html">Debt payoff</a>
+      <a href="./heloc-calculator.html">HELOC</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="container tool-shell">
+  <div class="tool-head">
+    <h1>2027 401(k) &amp; Employer Match Calculator</h1>
+    <p class="lede">Check your 2027 deferral limit, see whether you are leaving employer match on the table, and project your retirement balance year by year.</p>
+    <div class="meta-row">
+      <span class="pill">2027 IRS limits</span>
+      <span class="pill ok">No sign-up</span>
+      <span class="reviewed">Last reviewed: December 2026 · IRS IR-2026-136 / Notice 2026-66</span>
+    </div>
+  </div>
+  <p class="trust-line">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-2.9 8.1-7 10-4.1-1.9-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+    <span><strong>100% private — all calculations run in your browser, nothing leaves your device.</strong></span>
+  </p>
+
+  <div class="tool-layout">
+    <section class="panel" aria-label="401(k) inputs">
+      <div class="panel-head"><h2>Your details</h2><span class="pill">2027 tax year</span></div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="age">Current age</label>
+          <div class="input-wrap has-suffix"><input id="age" type="number" min="18" max="80" step="1" value="35" inputmode="numeric"><span class="suffix">yrs</span></div>
+        </div>
+        <div class="field">
+          <label for="retireAge">Retirement age</label>
+          <div class="input-wrap has-suffix"><input id="retireAge" type="number" min="19" max="100" step="1" value="65" inputmode="numeric"><span class="suffix">yrs</span></div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="balance">Current 401(k) balance</label>
+        <div class="input-wrap has-prefix"><span class="prefix">$</span><input id="balance" type="number" min="0" step="1000" value="50000" inputmode="decimal"></div>
+      </div>
+      <div class="field">
+        <label for="salary">Annual salary <span class="hint">gross, today</span></label>
+        <div class="input-wrap has-prefix"><span class="prefix">$</span><input id="salary" type="number" min="0" step="1000" value="85000" inputmode="decimal"></div>
+      </div>
+
+      <div class="field">
+        <label for="contribution">Your contribution <span class="hint">% of salary</span></label>
+        <div class="input-wrap has-suffix"><input id="contribution" type="number" min="0" max="100" step="0.1" value="10" inputmode="decimal"><span class="suffix">%</span></div>
+      </div>
+      <div class="label" style="font-size:.78rem;color:var(--muted);font-weight:650;margin-bottom:5px">2027 limit presets</div>
+      <div class="preset-row" aria-label="2027 contribution limit presets">
+        <button type="button" class="preset-btn" data-preset="standard">Max $25,500</button>
+        <button type="button" class="preset-btn" data-preset="fifty">Age 50+ · $34,000</button>
+        <button type="button" class="preset-btn" data-preset="sixty">Age 60–63 · $37,250</button>
+      </div>
+
+      <div class="divider"></div>
+      <h3>Employer match</h3>
+      <div class="field-row">
+        <div class="field">
+          <label for="matchRate">Employer matches</label>
+          <div class="input-wrap has-suffix"><input id="matchRate" type="number" min="0" max="300" step="5" value="50" inputmode="decimal"><span class="suffix">%</span></div>
+        </div>
+        <div class="field">
+          <label for="matchCap">up to this % of pay</label>
+          <div class="input-wrap has-suffix"><input id="matchCap" type="number" min="0" max="100" step="0.5" value="6" inputmode="decimal"><span class="suffix">%</span></div>
+        </div>
+      </div>
+      <p class="note" style="margin-top:-6px;margin-bottom:12px">Example above: 50% of the first 6% of your salary. Enter 100% / 3% for a dollar-for-dollar match on the first 3%.</p>
+
+      <div class="divider"></div>
+      <h3>Growth assumptions</h3>
+      <div class="field-row">
+        <div class="field">
+          <label for="returnRate">Annual return</label>
+          <div class="input-wrap has-suffix"><input id="returnRate" type="number" min="-20" max="30" step="0.1" value="7" inputmode="decimal"><span class="suffix">%</span></div>
+        </div>
+        <div class="field">
+          <label for="salaryGrowth">Annual raise</label>
+          <div class="input-wrap has-suffix"><input id="salaryGrowth" type="number" min="0" max="15" step="0.1" value="2.5" inputmode="decimal"><span class="suffix">%</span></div>
+        </div>
+      </div>
+      <p class="note">Projection assumes contributions are added at year-end and 2027 limits stay fixed. Future limits may be indexed higher.</p>
+    </section>
+
+    <section class="result-column" aria-label="401(k) results">
+      <div id="insight" class="note ok" role="status"></div>
+      <div class="result-hero">
+        <div class="label" id="heroLabel">Projected balance at age 65</div>
+        <div class="big" id="retBalance" data-testid="ret-balance">$0</div>
+        <div class="sub" id="retSub"></div>
+        <div class="hero-pills" id="heroPills"></div>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat"><div class="label">Your 2027 contribution</div><div class="value" id="statEmployee" data-testid="employee-contribution">$0</div><div class="note" id="statEmployeeNote"></div></div>
+        <div class="stat"><div class="label">Employer match this year</div><div class="value" id="statMatch" data-testid="employer-match">$0</div><div class="note" id="statMatchNote"></div></div>
+        <div class="stat"><div class="label">2027 employee limit</div><div class="value" id="statLimit" data-testid="contribution-limit">$25,500</div><div class="note" id="statLimitNote"></div></div>
+        <div class="stat"><div class="label">Total you contribute</div><div class="value" id="statTotalEmployee">$0</div><div class="note">through retirement</div></div>
+        <div class="stat"><div class="label">Total employer match</div><div class="value" id="statTotalMatch">$0</div><div class="note">through retirement</div></div>
+        <div class="stat"><div class="label">Investment growth</div><div class="value" id="statGrowth">$0</div><div class="note">hypothetical, before fees</div></div>
+      </div>
+
+      <div class="chart-card">
+        <div class="chart-head">
+          <div><h2>How the balance is built</h2><p class="chart-sub">Cumulative balance at sampled ages, split by source</p></div>
+        </div>
+        <div id="balanceChart" class="chart" role="img" aria-label="Stacked bar chart of projected 401(k) balance by age"></div>
+        <div class="legend" aria-hidden="true">
+          <span><i style="background:#0f766e"></i>Your contributions</span>
+          <span><i style="background:#2dd4bf"></i>Employer match</span>
+          <span><i style="background:#93c5fd"></i>Investment growth</span>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <div class="table-head">
+          <div><h2>Year-by-year projection</h2><p class="table-sub">All amounts are hypothetical and shown before taxes and fees</p></div>
+        </div>
+        <div class="table-wrap scroll-y" id="projectionTableWrap">
+          <table>
+            <thead><tr><th>Year</th><th>Age</th><th>Salary</th><th>Your contribution</th><th>Employer match</th><th>Growth</th><th>End balance</th></tr></thead>
+            <tbody id="projectionBody"></tbody>
+          </table>
+        </div>
+        <p class="table-note">Contributions are capped at the applicable 2027 deferral limit each year. Employer compensation is capped at the 2027 §401(a)(17) limit of $375,000. Annual additions excluding catch-up are capped at $75,000.</p>
+      </div>
+    </section>
+  </div>
+
+  <section class="section guide">
+    <div class="guide-grid">
+      <article class="prose">
+        <h2>How the 2027 401(k) calculator works</h2>
+        <p>This calculator combines the three numbers that most affect a workplace retirement balance: how much you defer, how much your employer adds, and how long the money compounds. Start with your current age, planned retirement age, current balance, and salary. Your contribution percentage is applied to salary and then checked against the official 2027 employee deferral limit.</p>
+        <p>For 2027, the base elective deferral limit is <strong>$25,500</strong>. Anyone age 50 or older may generally add an <strong>$8,500</strong> catch-up contribution, for $34,000 total. Workers who will be age 60, 61, 62, or 63 during 2027 get the SECURE 2.0 “super catch-up” of <strong>$11,750</strong>, for $37,250 total. These figures come from IRS News Release IR-2026-136 and Notice 2026-66, both issued November 12, 2026.</p>
+
+        <h3>Employer match formula</h3>
+        <p>Most plans describe their match in two parts: a match rate and a cap as a percentage of pay. The tool uses this formula, with eligible compensation capped at $375,000 for 2027:</p>
+        <div class="formula">Match = min(Your deferral, Capped salary × Match cap %) × Match rate %</div>
+        <p>For example, if you earn $85,000 and contribute 10% ($8,500), a 50% match on the first 6% of pay gives you 50% × $5,100 = <strong>$2,550</strong>. Contributing 6% or more captures the full match in that example. The tool flags “match left on the table” whenever your deferral falls short of the match cap.</p>
+
+        <h3>Projection assumptions and limits</h3>
+        <p>Each year, salary grows by your annual raise assumption. Your deferral is recalculated as a percentage of salary and capped at the limit for your age that year. The employer match is added using the formula above. Annual additions excluding catch-up are capped at the overall §415(c) limit of <strong>$75,000</strong> for 2027; catch-up contributions sit on top. We apply your annual return to the starting balance and then add that year's contributions at year-end.</p>
+        <p>The model holds 2027 dollar limits constant for simplicity. In reality, IRS limits are indexed to inflation and may rise, so a long projection could understate the contribution amounts you are allowed to make. The calculator does not model investment fees, taxes, vesting schedules, plan loans, or market volatility.</p>
+
+        <h3>Common mistakes to avoid</h3>
+        <ul>
+          <li><strong>Stopping at your match cap forever.</strong> The match is an immediate return, but it is only one part of saving enough for retirement.</li>
+          <li><strong>Ignoring the catch-up window.</strong> At ages 60–63, the higher catch-up is available for only four years; plan payroll limits can make it hard to catch up late in December.</li>
+          <li><strong>Using a single return assumption as a guarantee.</strong> A 7% average return is a modeling input, not a promise. Try 4% and 8% to see a range.</li>
+          <li><strong>Forgetting the per-paycheck math.</strong> To defer $25,500 over 26 paychecks, payroll should withhold about $981 per check, subject to your plan's timing rules.</li>
+        </ul>
+
+        <h2>Frequently asked questions</h2>
+        <div class="faq">
+          <details open><summary>What is the 2027 401(k) contribution limit?</summary><div class="faq-a"><p>For 2027, the employee elective deferral limit is $25,500. Workers age 50 and older can add an $8,500 catch-up contribution for a total of $34,000. Workers who reach age 60, 61, 62, or 63 during 2027 can add an $11,750 catch-up for a total of $37,250. These amounts are from IRS News Release IR-2026-136 and Notice 2026-66.</p></div></details>
+          <details><summary>How much do I need to contribute to get the full employer match?</summary><div class="faq-a"><p>It depends on your plan formula. If your employer matches 50% of the first 6% of salary, you need to contribute at least 6% of each paycheck to capture the full match. Enter your employer's match rate and match cap above to see whether your current contribution percentage is enough.</p></div></details>
+          <details><summary>Does this calculator include catch-up contributions?</summary><div class="faq-a"><p>Yes. The calculator applies the standard $25,500 limit under age 50, the $25,500 plus $8,500 catch-up limit for ages 50 and older, and the $25,500 plus $11,750 super catch-up limit for ages 60 through 63, based on your age in each projection year.</p></div></details>
+          <details><summary>Does employer match count toward the 401(k) contribution limit?</summary><div class="faq-a"><p>Employer match does not count toward the employee elective deferral limit, but it does count toward the overall annual additions limit under IRC section 415(c), which the IRS set at $75,000 for 2027. Catch-up contributions are not counted toward that overall limit. The calculator caps annual additions at $75,000 and adds catch-up on top.</p></div></details>
+          <details><summary>Why might my projected balance differ from my plan provider's estimate?</summary><div class="faq-a"><p>This tool assumes a constant annual return, contributions added at the end of each year, steady salary growth, and 2027 contribution limits held constant. Real markets fluctuate, future IRS limits may rise, and fees, taxes, vesting schedules, and mid-year contribution timing are not modeled.</p></div></details>
+        </div>
+
+        <p class="disclaimer"><strong>Educational estimate, not financial advice.</strong> Actual returns vary and may be negative. This calculator does not account for plan-specific rules, investment fees, taxes, or your complete financial situation. Contribution limits are those announced by the IRS for tax year 2027. Confirm your plan's match formula and payroll rules with your employer or plan administrator.</p>
+        <ul class="sources">
+          <li>IRS News Release IR-2026-136, Nov. 12, 2026: <a href="https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500" target="_blank" rel="noopener">401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500</a></li>
+          <li>IRS Notice 2026-66: <a href="https://www.irs.gov/pub/irs-drop/n-26-66.pdf" target="_blank" rel="noopener">2027 Amounts Relating to Retirement Plans and IRAs</a></li>
+        </ul>
+      </article>
+      <aside class="guide-aside" aria-label="Related tools">
+        <div class="aside-card">
+          <div class="mini-label">2027 employee limit</div>
+          <div class="mini-stat">$25,500</div>
+          <p class="note" style="margin:4px 0 0">$34,000 at age 50+ · $37,250 at ages 60–63</p>
+        </div>
+        <div class="aside-card">
+          <h3>Related calculators</h3>
+          <ul>
+            <li><a href="./roth-ira-calculator.html">Roth IRA growth &amp; tax-free advantage</a></li>
+            <li><a href="./credit-card-payoff.html">Credit card debt payoff comparison</a></li>
+            <li><a href="./heloc-calculator.html">HELOC draw &amp; repayment stress test</a></li>
+          </ul>
+        </div>
+        <div class="aside-card dark">
+          <h3>Your data stays here</h3>
+          <p>100% private — all calculations run in your browser, nothing leaves your device.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">JY</span><span>Payoff &amp; Retirement<small>by JYPLAYGAME</small></span></a>
+      <p>Free, private US finance calculators with visible assumptions and 2027 official limits. Operated by JYPLAYGAME.</p>
+      <p style="font-size:.78rem">100% private — all calculations run in your browser, nothing leaves your device.</p>
+    </div>
+    <div class="footer-links" aria-label="Footer links">
+      <a href="./401k-calculator.html">401(k) calculator</a>
+      <a href="./roth-ira-calculator.html">Roth IRA calculator</a>
+      <a href="./credit-card-payoff.html">Debt payoff calculator</a>
+      <a href="./heloc-calculator.html">HELOC calculator</a>
+      <a href="./about.html">About</a>
+      <a href="./privacy.html">Privacy</a>
+      <a href="./terms.html">Terms</a>
+      <a href="./contact.html">Contact</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span data-year>2026</span> JY Payoff · Operated by JYPLAYGAME</span>
+    <span>Educational estimates only · Not financial advice</span>
+  </div>
+</footer>
+
+<script src="./assets/site.js"></script>
+<script>
+(function () {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const BASE = 25500, CATCH50 = 8500, CATCH60 = 11750, DC415 = 75000, COMP_CAP = 375000;
+  const inputIds = ["age", "retireAge", "balance", "salary", "contribution", "matchRate", "matchCap", "returnRate", "salaryGrowth"];
+
+  function limitsForAge(a) {
+    let c = 0;
+    if (a >= 60 && a <= 63) c = CATCH60;
+    else if (a >= 50) c = CATCH50;
+    return { base: BASE, catchUp: c, total: BASE + c, label: a >= 60 && a <= 63 ? "age 60–63 super catch-up" : a >= 50 ? "age 50+ catch-up" : "standard limit" };
+  }
+  function readInputs() {
+    const age = JY.clamp(Math.round(JY.num($("age").value, 35)), 18, 80);
+    let retire = JY.clamp(Math.round(JY.num($("retireAge").value, 65)), 19, 100);
+    if (retire <= age) retire = Math.min(100, age + 1);
+    return {
+      age, retireAge: retire,
+      balance: Math.max(0, JY.num($("balance").value, 0)),
+      salary: Math.max(0, JY.num($("salary").value, 0)),
+      contributionPct: JY.clamp(JY.num($("contribution").value, 0), 0, 100),
+      matchRatePct: JY.clamp(JY.num($("matchRate").value, 0), 0, 300),
+      matchCapPct: JY.clamp(JY.num($("matchCap").value, 0), 0, 100),
+      returnPct: JY.clamp(JY.num($("returnRate").value, 7), -20, 30),
+      salaryGrowthPct: JY.clamp(JY.num($("salaryGrowth").value, 0), 0, 15)
+    };
+  }
+
+  function calculate(x) {
+    const years = x.retireAge - x.age;
+    let balance = x.balance, salary = x.salary;
+    let totalEmp = 0, totalMatch = 0, totalGrowth = 0;
+    const rows = [];
+    for (let i = 0; i < years; i++) {
+      const yAge = x.age + i;
+      const lim = limitsForAge(yAge);
+      const desired = salary * x.contributionPct / 100;
+      const employee = Math.min(desired, lim.total);
+      const comp = Math.min(salary, COMP_CAP);
+      const matchBeforeCap = Math.min(employee, comp * x.matchCapPct / 100) * (x.matchRatePct / 100);
+      const nonCatchupEmployee = Math.min(employee, BASE);
+      const match = Math.max(0, Math.min(matchBeforeCap, DC415 - nonCatchupEmployee));
+      const growth = balance * (x.returnPct / 100);
+      const endBalance = balance + growth + employee + match;
+      rows.push({ year: 2027 + i, age: yAge, salary, employee, match, growth, endBalance, limit: lim.total, base: lim.base, catchUp: lim.catchUp, matchCapped: match < matchBeforeCap - 0.01 });
+      totalEmp += employee; totalMatch += match; totalGrowth += growth;
+      balance = endBalance;
+      salary *= (1 + x.salaryGrowthPct / 100);
+    }
+    const first = rows[0];
+    const firstLim = limitsForAge(x.age);
+    const desiredFirst = x.salary * x.contributionPct / 100;
+    const maxMatchFirst = Math.min(firstLim.total, Math.min(x.salary, COMP_CAP) * x.matchCapPct / 100) * (x.matchRatePct / 100);
+    return {
+      years, rows, finalBalance: balance, totalEmp, totalMatch, totalGrowth,
+      first, firstLim, desiredFirst, maxMatchFirst, missedMatch: Math.max(0, maxMatchFirst - first.match),
+      employeeCapped: desiredFirst > firstLim.total + 0.5
+    };
+  }
+
+  function render() {
+    const x = readInputs();
+    const r = calculate(x);
+    const first = r.first;
+
+    $("heroLabel").textContent = "Projected balance at age " + x.retireAge;
+    $("retBalance").textContent = JY.fmtUSD(r.finalBalance);
+    $("retSub").textContent = "in " + r.years + " year" + (r.years === 1 ? "" : "s") + " · starting from " + JY.fmtUSD(x.balance);
+    $("heroPills").innerHTML = "<span>Total contributed " + JY.fmtUSD(r.totalEmp + r.totalMatch) + "</span><span>Growth " + JY.fmtUSD(r.totalGrowth) + "</span>";
+
+    $("statEmployee").textContent = JY.fmtUSD(first.employee);
+    $("statEmployeeNote").textContent = r.employeeCapped
+      ? "Capped at the 2027 limit for " + r.firstLim.label
+      : (x.contributionPct.toFixed(1).replace(/\.0$/, "") + "% of today's salary");
+
+    $("statMatch").textContent = JY.fmtUSD(first.match);
+    $("statMatchNote").textContent = r.missedMatch > 0.5
+      ? "Full match would be " + JY.fmtUSD(r.maxMatchFirst)
+      : (first.match > 0 ? "Full match captured" : "No match in this plan");
+
+    $("statLimit").textContent = JY.fmtUSD(r.firstLim.total);
+    $("statLimitNote").textContent = r.firstLim.catchUp > 0
+      ? "$25,500 base + " + JY.fmtUSD(r.firstLim.catchUp) + " catch-up"
+      : "Base elective deferral limit";
+    $("statTotalEmployee").textContent = JY.fmtUSD(r.totalEmp);
+    $("statTotalMatch").textContent = JY.fmtUSD(r.totalMatch);
+    $("statGrowth").textContent = JY.fmtUSD(r.totalGrowth);
+
+    const insight = $("insight");
+    insight.className = "note";
+    if (r.years <= 0) {
+      insight.classList.add("bad");
+      insight.textContent = "Retirement age must be later than your current age. Showing a one-year illustration.";
+    } else if (r.employeeCapped) {
+      insight.classList.add("info");
+      insight.textContent = "Your entered " + JY.fmtUSD(r.desiredFirst) + " deferral exceeds the 2027 limit for your age (" + JY.fmtUSD(r.firstLim.total) + "). The projection caps your contribution at the limit.";
+    } else if (r.missedMatch > 0.5) {
+      insight.classList.add("warn");
+      insight.textContent = "You are leaving " + JY.fmtUSD(r.missedMatch) + " of employer match on the table this year. Contributing enough to reach the " + x.matchCapPct + "% match cap would capture it.";
+    } else if (first.matchCapped) {
+      insight.classList.add("warn");
+      insight.textContent = "Your combined employee and employer additions reach the 2027 §415(c) annual additions limit, so part of the employer match is not included.";
+    } else if (first.match > 0) {
+      insight.classList.add("ok");
+      insight.textContent = "You are on track to capture the full employer match this year: " + JY.fmtUSD(first.match) + " added on top of your " + JY.fmtUSD(first.employee) + " contribution.";
+    } else {
+      insight.classList.add("info");
+      insight.textContent = "No employer match is included. Check your plan summary or enter the match formula in the panel.";
+    }
+
+    // Chart — sample up to 10 evenly spaced years including the first and last
+    const rows = r.rows;
+    let idx = [];
+    if (rows.length <= 10) idx = rows.map((_, i) => i);
+    else {
+      for (let k = 0; k < 10; k++) idx.push(Math.round(k * (rows.length - 1) / 9));
+      idx = Array.from(new Set(idx));
+    }
+    const labels = [], cEmp = [], cMatch = [], cGrowth = [];
+    let runEmp = 0, runMatch = 0;
+    const sampleSet = new Set(idx);
+    rows.forEach((row, i) => {
+      runEmp += row.employee; runMatch += row.match;
+      if (sampleSet.has(i)) {
+        labels.push("Age " + row.age);
+        cEmp.push(runEmp); cMatch.push(runMatch); cGrowth.push(Math.max(0, row.endBalance - runEmp - runMatch));
+      }
+    });
+    JY.stackedBars($("balanceChart"), {
+      labels: labels,
+      ariaLabel: "Projected 401(k) balance by age, split into your contributions, employer match, and investment growth",
+      series: [
+        { name: "Your contributions", color: "#0f766e", values: cEmp },
+        { name: "Employer match", color: "#2dd4bf", values: cMatch },
+        { name: "Investment growth", color: "#93c5fd", values: cGrowth }
+      ]
+    });
+
+    $("projectionBody").innerHTML = rows.map(function (row) {
+      return "<tr><td>" + row.year + "</td><td>" + row.age + "</td><td>" + JY.fmtUSD(row.salary) + "</td><td>" + JY.fmtUSD(row.employee) + "</td><td>" + JY.fmtUSD(row.match) + "</td><td>" + JY.fmtUSD(row.growth) + "</td><td class=\"strong\">" + JY.fmtUSD(row.endBalance) + "</td></tr>";
+    }).join("");
+  }
+
+  inputIds.forEach(function (id) { $(id).addEventListener("input", render); });
+  document.querySelectorAll(".preset-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      const p = btn.getAttribute("data-preset");
+      const salary = Math.max(1, JY.num($("salary").value, 85000));
+      let limit = 25500;
+      if (p === "fifty") { limit = 34000; $("age").value = 50; }
+      if (p === "sixty") { limit = 37250; $("age").value = 60; }
+      const pct = Math.min(100, Math.round((limit / salary) * 100 * 1e6) / 1e6);
+      $("contribution").value = pct;
+      render();
+    });
+  });
+  render();
+})();
+</script>
+</body>
+</html>

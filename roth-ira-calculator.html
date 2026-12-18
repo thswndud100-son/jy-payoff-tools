@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 Roth IRA Growth &amp; Tax-Free Advantage Calculator | JY Payoff</title>
+<meta name="description" content="Free 2027 Roth IRA calculator: check MAGI eligibility and phase-out ranges by filing status, project tax-free growth, and compare a Roth IRA with a taxable account. Official 2027 IRS limits.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="canonical" href="https://payoff.jyplaygame.com/roth-ira-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JY Payoff">
+<meta property="og:title" content="2027 Roth IRA Growth &amp; Tax-Free Advantage Calculator">
+<meta property="og:description" content="Check your 2027 Roth IRA eligibility and compare tax-free Roth growth with a taxable brokerage account.">
+<meta property="og:url" content="https://payoff.jyplaygame.com/roth-ira-calculator.html">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230f766e'/%3E%3Cpath d='M20 17h14c8 0 13 4.5 13 11.5S42 40 34 40h-6v9h-8V17zm8 7v9h6c3.4 0 5-1.5 5-4.5S37.4 24 34 24h-6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./assets/styles.css">
+<meta name="google-adsense-account" content="ca-pub-4484121394056624">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4484121394056624" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://payoff.jyplaygame.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Roth IRA Growth & Tax-Free Advantage Calculator", "item": "https://payoff.jyplaygame.com/roth-ira-calculator.html"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What are the 2027 Roth IRA income limits?", "acceptedAnswer": {"@type": "Answer", "text": "For 2027, the Roth IRA MAGI phase-out range is $158,000 to $173,000 for single filers and heads of household, $250,000 to $260,000 for married couples filing jointly, and $0 to $10,000 for married individuals filing separately. These ranges are from IRS News Release IR-2026-136 and Notice 2026-66."}},
+    {"@type": "Question", "name": "What is the 2027 Roth IRA contribution limit?", "acceptedAnswer": {"@type": "Answer", "text": "The 2027 IRA contribution limit is $7,500 for those under age 50 and $8,600 for those age 50 or older, including the $1,100 catch-up contribution. The amount cannot exceed earned compensation for the year."}},
+    {"@type": "Question", "name": "How is the Roth IRA contribution reduced inside the phase-out range?", "acceptedAnswer": {"@type": "Answer", "text": "Inside the phase-out range, the maximum contribution is generally the full limit multiplied by the fraction of the range below the upper threshold. This calculator uses a proportional estimate: full limit times (upper MAGI limit minus your MAGI) divided by the width of the range. The IRS worksheet has rounding details, so confirm the final amount with tax software or a tax professional."}},
+    {"@type": "Question", "name": "What does the taxable account comparison assume?", "acceptedAnswer": {"@type": "Answer", "text": "It invests the same after-tax amount each year and assumes the same starting balance already has cost basis. The annual return is reduced by the tax drag you enter for dividends and distributions, and unrealized gains are taxed at your long-term capital gains rate when withdrawn. The Roth IRA is assumed to be a qualified distribution, so it is tax-free at withdrawal."}},
+    {"@type": "Question", "name": "Does this calculator cover backdoor Roth conversions?", "acceptedAnswer": {"@type": "Answer", "text": "No. It models direct Roth IRA contributions and MAGI eligibility only. Backdoor Roth conversions, the pro-rata rule for existing pre-tax IRA balances, and Roth conversion taxes are outside this calculator. A tax professional can help evaluate those strategies."}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./index.html" aria-label="JY Payoff home">
+      <span class="brand-mark" aria-hidden="true">JY</span>
+      <span>Payoff &amp; Retirement<small>by JYPLAYGAME</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="./index.html">Home</a>
+      <a href="./401k-calculator.html">401(k)</a>
+      <a href="./roth-ira-calculator.html" aria-current="page">Roth IRA</a>
+      <a href="./credit-card-payoff.html">Debt payoff</a>
+      <a href="./heloc-calculator.html">HELOC</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="container tool-shell">
+  <div class="tool-head">
+    <h1>2027 Roth IRA Growth &amp; Tax-Free Advantage Calculator</h1>
+    <p class="lede">Check whether your income allows a direct 2027 Roth IRA contribution, then compare projected tax-free Roth growth with the same money invested in a taxable brokerage account.</p>
+    <div class="meta-row">
+      <span class="pill">2027 IRS limits</span>
+      <span class="pill ok">No sign-up</span>
+      <span class="reviewed">Last reviewed: December 2026 · IRS IR-2026-136 / Notice 2026-66</span>
+    </div>
+  </div>
+  <p class="trust-line">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-2.9 8.1-7 10-4.1-1.9-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+    <span><strong>100% private — all calculations run in your browser, nothing leaves your device.</strong></span>
+  </p>
+
+  <div class="tool-layout">
+    <section class="panel" aria-label="Roth IRA inputs">
+      <div class="panel-head"><h2>Your details</h2><span class="pill">2027 tax year</span></div>
+
+      <div class="field">
+        <label for="filing">Filing status</label>
+        <select id="filing">
+          <option value="single">Single or Head of household</option>
+          <option value="mfj">Married filing jointly</option>
+          <option value="mfs">Married filing separately</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="magi">Modified adjusted gross income (MAGI)</label>
+        <div class="input-wrap has-prefix"><span class="prefix">$</span><input id="magi" type="number" min="0" step="1000" value="120000" inputmode="decimal"></div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="age">Current age</label>
+          <div class="input-wrap has-suffix"><input id="age" type="number" min="18" max="80" step="1" value="35" inputmode="numeric"><span class="suffix">yrs</span></div>
+        </div>
+        <div class="field">
+          <label for="retireAge">Retirement age</label>
+          <div class="input-wrap has-suffix"><input id="retireAge" type="number" min="19" max="100" step="1" value="65" inputmode="numeric"><span class="suffix">yrs</span></div>
+        </div>
+      </div>
+      <div class="field">
+        <label for="rothBalance">Current Roth IRA balance</label>
+        <div class="input-wrap has-prefix"><span class="prefix">$</span><input id="rothBalance" type="number" min="0" step="1000" value="15000" inputmode="decimal"></div>
+      </div>
+      <div class="field">
+        <label for="annualContribution">Planned annual contribution</label>
+        <div class="input-wrap has-prefix"><span class="prefix">$</span><input id="annualContribution" type="number" min="0" step="100" value="7500" inputmode="decimal"></div>
+      </div>
+      <div class="preset-row" aria-label="Contribution presets">
+        <button type="button" class="preset-btn" data-roth-preset="under50">Under 50 · $7,500</button>
+        <button type="button" class="preset-btn" data-roth-preset="fiftyplus">Age 50+ · $8,600</button>
+        <button type="button" class="preset-btn" data-roth-preset="allowed">Use allowed max</button>
+      </div>
+
+      <div class="divider"></div>
+      <h3>Growth &amp; tax assumptions</h3>
+      <div class="field-row">
+        <div class="field">
+          <label for="returnRate">Annual return</label>
+          <div class="input-wrap has-suffix"><input id="returnRate" type="number" min="-20" max="30" step="0.1" value="7" inputmode="decimal"><span class="suffix">%</span></div>
+        </div>
+        <div class="field">
+          <label for="taxDrag">Taxable drag / yr</label>
+          <div class="input-wrap has-suffix"><input id="taxDrag" type="number" min="0" max="5" step="0.05" value="0.3" inputmode="decimal"><span class="suffix">%</span></div>
+        </div>
+      </div>
+      <div class="field">
+        <label for="capGains">Taxable-account tax on gains <span class="hint">at withdrawal</span></label>
+        <div class="input-wrap has-suffix"><input id="capGains" type="number" min="0" max="50" step="1" value="15" inputmode="decimal"><span class="suffix">%</span></div>
+      </div>
+      <p class="note">Tax drag estimates yearly tax lost to dividends and fund distributions in a taxable account. Contributions are assumed to be made at year-end, with the 2027 limits held constant.</p>
+    </section>
+
+    <section class="result-column" aria-label="Roth IRA results">
+      <div id="rothInsight" class="note ok" role="status"></div>
+      <div class="result-hero">
+        <div class="label" id="rothHeroLabel">Projected tax-free Roth balance at age 65</div>
+        <div class="big" id="rothBalanceOut" data-testid="roth-balance">$0</div>
+        <div class="sub" id="rothSub"></div>
+        <div class="hero-pills" id="rothPills"></div>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat"><div class="label">2027 max for your age</div><div class="value" id="statRothMax" data-testid="roth-max">$7,500</div><div class="note" id="statRothMaxNote">before MAGI phase-out</div></div>
+        <div class="stat"><div class="label">Your allowed 2027 contribution</div><div class="value" id="statAllowed" data-testid="roth-allowed">$7,500</div><div class="note" id="statAllowedNote">after MAGI phase-out</div></div>
+        <div class="stat"><div class="label">Contribution used in 2027</div><div class="value" id="statUsed">$7,500</div><div class="note" id="statUsedNote">planned amount</div></div>
+        <div class="stat"><div class="label">Total contributions</div><div class="value" id="statTotalContrib">$0</div><div class="note">through retirement</div></div>
+        <div class="stat"><div class="label">Taxable account after tax</div><div class="value" id="statTaxable">$0</div><div class="note">same after-tax outlay</div></div>
+        <div class="stat"><div class="label">Tax-free advantage</div><div class="value" id="statAdvantage">$0</div><div class="note">Roth minus taxable after tax</div></div>
+      </div>
+
+      <div class="chart-card">
+        <div class="chart-head">
+          <div><h2>Roth IRA vs taxable account</h2><p class="chart-sub">Projected after-tax value at sampled ages</p></div>
+        </div>
+        <div id="rothChart" class="chart" role="img" aria-label="Grouped bar chart comparing projected Roth IRA balance with a taxable account after tax"></div>
+        <div class="legend" aria-hidden="true">
+          <span><i style="background:#0f766e"></i>Roth IRA (tax-free qualified withdrawals)</span>
+          <span><i style="background:#94a3b8"></i>Taxable account after tax</span>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <div class="table-head">
+          <div><h2>Year-by-year projection</h2><p class="table-sub">Roth contributions capped at your estimated allowed amount each year</p></div>
+        </div>
+        <div class="table-wrap scroll-y">
+          <table>
+            <thead><tr><th>Year</th><th>Age</th><th>Contribution</th><th>Roth balance</th><th>Taxable balance</th><th>Taxable after tax</th></tr></thead>
+            <tbody id="rothBody"></tbody>
+          </table>
+        </div>
+        <p class="table-note">Taxable account: starting balance treated as cost basis, annual return reduced by tax drag, gains taxed at the capital gains rate shown. Roth: qualified withdrawals assumed tax-free. State taxes, fees, and required distributions are not modeled.</p>
+      </div>
+    </section>
+  </div>
+
+  <section class="section guide">
+    <div class="guide-grid">
+      <article class="prose">
+        <h2>How the 2027 Roth IRA calculator works</h2>
+        <p>A Roth IRA is funded with after-tax dollars. Qualified withdrawals are generally tax-free, which makes it different from both a traditional IRA and an ordinary brokerage account. This tool first checks whether your income allows a direct contribution for 2027, then projects how the account could grow and compares it with a taxable account invested in the same mix.</p>
+
+        <h3>2027 contribution limit and MAGI phase-out</h3>
+        <p>The 2027 IRA contribution limit is <strong>$7,500</strong>, or <strong>$8,600</strong> at age 50 or older including the $1,100 catch-up. Eligibility for a direct Roth contribution phases out over these modified adjusted gross income (MAGI) ranges:</p>
+        <ul>
+          <li><strong>Single or Head of Household:</strong> $158,000–$173,000</li>
+          <li><strong>Married Filing Jointly:</strong> $250,000–$260,000</li>
+          <li><strong>Married Filing Separately:</strong> $0–$10,000</li>
+        </ul>
+        <p>Below the range, the full limit is available. Above it, no direct contribution is allowed. Inside the range, the calculator estimates your maximum as:</p>
+        <div class="formula">Max contribution = Full limit × (Upper MAGI − Your MAGI) ÷ (Upper MAGI − Lower MAGI)</div>
+        <p>The IRS worksheet applies its own rounding steps, and your contribution cannot exceed taxable compensation for the year. Treat the result as a planning estimate and confirm the exact figure with tax software or a tax professional. These thresholds are from IRS News Release IR-2026-136 and Notice 2026-66.</p>
+
+        <h3>Roth vs taxable comparison</h3>
+        <p>Both accounts receive the same annual amount — the Roth-eligible contribution used in the model. The Roth grows at your expected return, and its qualified withdrawals are assumed tax-free. The taxable account grows at the expected return minus the annual tax drag you enter, which represents tax on dividends and fund distributions. Contributions add to its cost basis. At retirement, tax is calculated on the account's gain:</p>
+        <div class="formula">Taxable after-tax value = Balance − max(0, Balance − Basis) × Capital gains tax rate</div>
+        <p>The starting Roth balance is mirrored as a taxable starting balance with the same cost basis, so the comparison isolates the tax treatment of future growth. The model does not include income limits on future contributions, state taxes, fees, or required minimum distributions. It assumes you meet the Roth qualified distribution rules, which generally require the account to be open at least five years and a qualifying event such as reaching age 59½.</p>
+
+        <h3>Common mistakes to avoid</h3>
+        <ul>
+          <li><strong>Using gross salary instead of MAGI.</strong> MAGI includes certain additions such as tax-exempt interest and student loan interest deductions. Check the worksheet before deciding you are ineligible.</li>
+          <li><strong>Missing the contribution deadline.</strong> A 2027 contribution can generally be made until the tax-filing deadline in April 2028.</li>
+          <li><strong>Ignoring excess contribution rules.</strong> Excess Roth contributions are subject to a 6% excise tax each year until corrected, so do not contribute more than your calculated limit.</li>
+          <li><strong>Confusing backdoor Roth with direct eligibility.</strong> Conversion strategies involve separate rules, including the pro-rata rule for pre-tax IRA balances, and are not modeled here.</li>
+        </ul>
+
+        <h2>Frequently asked questions</h2>
+        <div class="faq">
+          <details open><summary>What are the 2027 Roth IRA income limits?</summary><div class="faq-a"><p>For 2027, the Roth IRA MAGI phase-out range is $158,000 to $173,000 for single filers and heads of household, $250,000 to $260,000 for married couples filing jointly, and $0 to $10,000 for married individuals filing separately. These ranges are from IRS News Release IR-2026-136 and Notice 2026-66.</p></div></details>
+          <details><summary>What is the 2027 Roth IRA contribution limit?</summary><div class="faq-a"><p>The 2027 IRA contribution limit is $7,500 for those under age 50 and $8,600 for those age 50 or older, including the $1,100 catch-up contribution. The amount cannot exceed earned compensation for the year.</p></div></details>
+          <details><summary>How is the Roth IRA contribution reduced inside the phase-out range?</summary><div class="faq-a"><p>Inside the phase-out range, the maximum contribution is generally the full limit multiplied by the fraction of the range below the upper threshold. This calculator uses a proportional estimate: full limit times (upper MAGI limit minus your MAGI) divided by the width of the range. The IRS worksheet has rounding details, so confirm the final amount with tax software or a tax professional.</p></div></details>
+          <details><summary>What does the taxable account comparison assume?</summary><div class="faq-a"><p>It invests the same after-tax amount each year and assumes the same starting balance already has cost basis. The annual return is reduced by the tax drag you enter for dividends and distributions, and unrealized gains are taxed at your long-term capital gains rate when withdrawn. The Roth IRA is assumed to be a qualified distribution, so it is tax-free at withdrawal.</p></div></details>
+          <details><summary>Does this calculator cover backdoor Roth conversions?</summary><div class="faq-a"><p>No. It models direct Roth IRA contributions and MAGI eligibility only. Backdoor Roth conversions, the pro-rata rule for existing pre-tax IRA balances, and Roth conversion taxes are outside this calculator. A tax professional can help evaluate those strategies.</p></div></details>
+        </div>
+
+        <p class="disclaimer"><strong>Educational estimate, not tax or investment advice.</strong> MAGI eligibility, phase-out rounding, penalties, and tax treatment depend on your full tax situation. Future contribution limits and returns are uncertain. Confirm your 2027 eligibility with IRS Publication 590-A, tax software, or a qualified tax professional before contributing.</p>
+        <ul class="sources">
+          <li>IRS News Release IR-2026-136, Nov. 12, 2026: <a href="https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500" target="_blank" rel="noopener">401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500</a></li>
+          <li>IRS Notice 2026-66: <a href="https://www.irs.gov/pub/irs-drop/n-26-66.pdf" target="_blank" rel="noopener">2027 Amounts Relating to Retirement Plans and IRAs</a></li>
+          <li>IRS Publication 590-A: <a href="https://www.irs.gov/publications/p590a" target="_blank" rel="noopener">Contributions to Individual Retirement Arrangements (IRAs)</a></li>
+        </ul>
+      </article>
+      <aside class="guide-aside" aria-label="Related tools">
+        <div class="aside-card">
+          <div class="mini-label">2027 IRA limit</div>
+          <div class="mini-stat">$7,500</div>
+          <p class="note" style="margin:4px 0 0">$8,600 at age 50+ including the $1,100 catch-up</p>
+        </div>
+        <div class="aside-card">
+          <h3>Related calculators</h3>
+          <ul>
+            <li><a href="./401k-calculator.html">2027 401(k) &amp; employer match</a></li>
+            <li><a href="./credit-card-payoff.html">Credit card debt payoff comparison</a></li>
+            <li><a href="./heloc-calculator.html">HELOC draw &amp; repayment stress test</a></li>
+          </ul>
+        </div>
+        <div class="aside-card dark">
+          <h3>Your data stays here</h3>
+          <p>100% private — all calculations run in your browser, nothing leaves your device.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">JY</span><span>Payoff &amp; Retirement<small>by JYPLAYGAME</small></span></a>
+      <p>Free, private US finance calculators with visible assumptions and 2027 official limits. Operated by JYPLAYGAME.</p>
+      <p style="font-size:.78rem">100% private — all calculations run in your browser, nothing leaves your device.</p>
+    </div>
+    <div class="footer-links" aria-label="Footer links">
+      <a href="./401k-calculator.html">401(k) calculator</a>
+      <a href="./roth-ira-calculator.html">Roth IRA calculator</a>
+      <a href="./credit-card-payoff.html">Debt payoff calculator</a>
+      <a href="./heloc-calculator.html">HELOC calculator</a>
+      <a href="./about.html">About</a>
+      <a href="./privacy.html">Privacy</a>
+      <a href="./terms.html">Terms</a>
+      <a href="./contact.html">Contact</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span data-year>2026</span> JY Payoff · Operated by JYPLAYGAME</span>
+    <span>Educational estimates only · Not financial advice</span>
+  </div>
+</footer>
+
+<script src="./assets/site.js"></script>
+<script>
+(function () {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const BASE = 7500, CATCH = 1100;
+  const brackets = {
+    single: { lo: 158000, hi: 173000, name: "single filers and heads of household" },
+    mfj: { lo: 250000, hi: 260000, name: "married couples filing jointly" },
+    mfs: { lo: 0, hi: 10000, name: "married individuals filing separately" }
+  };
+  const ids = ["filing", "magi", "age", "retireAge", "rothBalance", "annualContribution", "returnRate", "taxDrag", "capGains"];
+
+  function factorFor(magi, status) {
+    const b = brackets[status] || brackets.single;
+    if (magi <= b.lo) return 1;
+    if (magi >= b.hi) return 0;
+    return (b.hi - magi) / (b.hi - b.lo);
+  }
+  function maxAgeLimit(age) { return BASE + (age >= 50 ? CATCH : 0); }
+  function allowedFor(magi, status, age) { return maxAgeLimit(age) * factorFor(magi, status); }
+
+  function read() {
+    const age = JY.clamp(Math.round(JY.num($("age").value, 35)), 18, 80);
+    let retire = JY.clamp(Math.round(JY.num($("retireAge").value, 65)), 19, 100);
+    if (retire <= age) retire = Math.min(100, age + 1);
+    return {
+      filing: $("filing").value,
+      magi: Math.max(0, JY.num($("magi").value, 0)),
+      age, retireAge: retire,
+      rothBalance: Math.max(0, JY.num($("rothBalance").value, 0)),
+      annualContribution: Math.max(0, JY.num($("annualContribution").value, 0)),
+      returnPct: JY.clamp(JY.num($("returnRate").value, 7), -20, 30),
+      dragPct: JY.clamp(JY.num($("taxDrag").value, 0.3), 0, 5),
+      capGainsPct: JY.clamp(JY.num($("capGains").value, 15), 0, 50)
+    };
+  }
+
+  function calculate(x) {
+    const years = x.retireAge - x.age;
+    let roth = x.rothBalance, taxable = x.rothBalance, basis = x.rothBalance;
+    let totalContrib = 0;
+    const rows = [];
+    for (let i = 0; i < years; i++) {
+      const yAge = x.age + i;
+      const allowed = allowedFor(x.magi, x.filing, yAge);
+      const contribution = Math.min(x.annualContribution, allowed);
+      const rothGrowth = roth * x.returnPct / 100;
+      roth = roth + rothGrowth + contribution;
+      const taxableGrowth = taxable * (x.returnPct - x.dragPct) / 100;
+      taxable = taxable + taxableGrowth + contribution;
+      basis += contribution;
+      const taxDue = Math.max(0, taxable - basis) * x.capGainsPct / 100;
+      const taxableAfterTax = taxable - taxDue;
+      totalContrib += contribution;
+      rows.push({ year: 2027 + i, age: yAge, allowed, contribution, roth, taxable, taxableAfterTax });
+    }
+    return {
+      years, rows, finalRoth: roth, finalTaxable: taxable,
+      finalTaxableAfterTax: Math.max(0, taxable - Math.max(0, taxable - basis) * x.capGainsPct / 100),
+      advantage: roth - (taxable - Math.max(0, taxable - basis) * x.capGainsPct / 100),
+      totalContrib
+    };
+  }
+
+  function render() {
+    const x = read();
+    const r = calculate(x);
+    const first = r.rows[0];
+    const max2027 = maxAgeLimit(x.age);
+    const allowed2027 = allowedFor(x.magi, x.filing, x.age);
+    const factor = factorFor(x.magi, x.filing);
+    const b = brackets[x.filing];
+
+    $("rothHeroLabel").textContent = "Projected tax-free Roth balance at age " + x.retireAge;
+    $("rothBalanceOut").textContent = JY.fmtUSD(r.finalRoth);
+    $("rothSub").textContent = "in " + r.years + " year" + (r.years === 1 ? "" : "s") + " · assumes qualified, tax-free withdrawals";
+    $("rothPills").innerHTML = "<span>Taxable account after tax " + JY.fmtUSD(r.finalTaxableAfterTax) + "</span><span>Tax-free advantage " + JY.fmtUSD(r.advantage) + "</span>";
+
+    $("statRothMax").textContent = JY.fmtUSD(max2027);
+    $("statRothMaxNote").textContent = x.age >= 50 ? "$7,500 + $1,100 catch-up" : "before MAGI phase-out";
+    $("statAllowed").textContent = JY.fmtUSD(allowed2027);
+    $("statAllowedNote").textContent = factor === 1 ? "full eligibility" : factor === 0 ? "not eligible directly" : "estimated after phase-out";
+    $("statUsed").textContent = JY.fmtUSD(first.contribution);
+    $("statUsedNote").textContent = x.annualContribution > allowed2027 + 0.5 ? "capped at allowed amount" : "your planned contribution";
+    $("statTotalContrib").textContent = JY.fmtUSD(r.totalContrib);
+    $("statTaxable").textContent = JY.fmtUSD(r.finalTaxableAfterTax);
+    $("statAdvantage").textContent = JY.fmtUSD(r.advantage);
+
+    const insight = $("rothInsight");
+    insight.className = "note";
+    let msg = "";
+    if (factor === 1) {
+      insight.classList.add("ok");
+      msg = "MAGI " + JY.fmtUSD(x.magi) + " is below the 2027 " + JY.fmtUSD(b.lo) + "–" + JY.fmtUSD(b.hi) + " phase-out for " + b.name + ". Full direct Roth IRA eligibility: up to " + JY.fmtUSD(allowed2027) + " for 2027.";
+    } else if (factor === 0) {
+      insight.classList.add("bad");
+      msg = "MAGI " + JY.fmtUSD(x.magi) + " is at or above the 2027 upper limit of " + JY.fmtUSD(b.hi) + " for " + b.name + ". Direct Roth IRA contributions are not allowed for 2027; the projection continues with your existing balance only.";
+    } else {
+      insight.classList.add("warn");
+      msg = "Your MAGI is inside the 2027 " + JY.fmtUSD(b.lo) + "–" + JY.fmtUSD(b.hi) + " phase-out range for " + b.name + ". Estimated maximum direct contribution: " + JY.fmtUSD(allowed2027) + " (proportional estimate; IRS worksheet rounding may differ slightly).";
+    }
+    if (x.annualContribution > allowed2027 + 0.5 && allowed2027 > 0) {
+      msg += " Your planned " + JY.fmtUSD(x.annualContribution) + " is capped at " + JY.fmtUSD(allowed2027) + ".";
+    }
+    if (r.years > 0 && x.age < 50 && r.retireAge > 50) {
+      msg += " Projection allows the $1,100 IRA catch-up in years you are age 50+.";
+    }
+    insight.textContent = msg;
+
+    const rows = r.rows;
+    let idx = [];
+    if (rows.length <= 10) idx = rows.map((_, i) => i);
+    else {
+      for (let k = 0; k < 10; k++) idx.push(Math.round(k * (rows.length - 1) / 9));
+      idx = Array.from(new Set(idx));
+    }
+    const labels = idx.map(i => "Age " + rows[i].age);
+    JY.groupedBars($("rothChart"), {
+      labels: labels,
+      ariaLabel: "Comparison of projected Roth IRA balance and taxable account after-tax balance by age",
+      series: [
+        { name: "Roth IRA", color: "#0f766e", values: idx.map(i => rows[i].roth) },
+        { name: "Taxable account after tax", color: "#94a3b8", values: idx.map(i => rows[i].taxableAfterTax) }
+      ]
+    });
+
+    $("rothBody").innerHTML = rows.map(function (row) {
+      return "<tr><td>" + row.year + "</td><td>" + row.age + "</td><td>" + JY.fmtUSD(row.contribution) + "</td><td class=\"strong\">" + JY.fmtUSD(row.roth) + "</td><td>" + JY.fmtUSD(row.taxable) + "</td><td>" + JY.fmtUSD(row.taxableAfterTax) + "</td></tr>";
+    }).join("");
+  }
+
+  ids.forEach(function (id) { $(id).addEventListener("input", render); $(id).addEventListener("change", render); });
+  document.querySelectorAll("[data-roth-preset]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      const p = btn.getAttribute("data-roth-preset");
+      if (p === "under50") { $("age").value = 35; $("annualContribution").value = 7500; }
+      if (p === "fiftyplus") { $("age").value = 50; $("annualContribution").value = 8600; }
+      if (p === "allowed") {
+        const x = read();
+        $("annualContribution").value = Math.floor(allowedFor(x.magi, x.filing, x.age));
+      }
+      render();
+    });
+  });
+  render();
+})();
+</script>
+</body>
+</html>

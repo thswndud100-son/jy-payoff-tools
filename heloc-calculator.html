@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HELOC Draw &amp; Repayment Calculator with Rate Stress Test | JY Payoff</title>
+<meta name="description" content="Free HELOC calculator: estimate available credit, interest-only draw-period payments, repayment-period principal and interest, total interest, and +1% / +2% variable rate stress tests.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="canonical" href="https://payoff.jyplaygame.com/heloc-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JY Payoff">
+<meta property="og:title" content="HELOC Draw &amp; Repayment Calculator with Rate Stress Test">
+<meta property="og:description" content="Estimate HELOC draw and repayment payments, then see the impact of +1% and +2% rate increases.">
+<meta property="og:url" content="https://payoff.jyplaygame.com/heloc-calculator.html">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230f766e'/%3E%3Cpath d='M20 17h14c8 0 13 4.5 13 11.5S42 40 34 40h-6v9h-8V17zm8 7v9h6c3.4 0 5-1.5 5-4.5S37.4 24 34 24h-6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./assets/styles.css">
+<meta name="google-adsense-account" content="ca-pub-4484121394056624">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4484121394056624" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://payoff.jyplaygame.com/"},
+    {"@type": "ListItem", "position": 2, "name": "HELOC Draw & Repayment Calculator", "item": "https://payoff.jyplaygame.com/heloc-calculator.html"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "How are HELOC payments calculated during the draw period?", "acceptedAnswer": {"@type": "Answer", "text": "Many HELOCs allow interest-only payments during the draw period. The monthly payment is the outstanding balance multiplied by the annual percentage rate divided by 12. This calculator assumes the full draw amount is taken at the start of the draw period and stays outstanding until repayment begins."}},
+    {"@type": "Question", "name": "What happens to my HELOC payment when the repayment period starts?", "acceptedAnswer": {"@type": "Answer", "text": "At the end of the draw period, the outstanding balance is typically amortized over the remaining repayment term. The payment switches from interest-only to principal and interest, so it usually rises. This calculator uses a fully amortizing monthly payment over the repayment years you enter."}},
+    {"@type": "Question", "name": "How do the +1% and +2% stress tests work?", "acceptedAnswer": {"@type": "Answer", "text": "The stress tests add 1 and 2 percentage points to the starting APR and hold that higher rate through both the draw and repayment periods. They show how a variable-rate HELOC's monthly payments and total interest could change if rates rise. Real HELOC rates can move up or down with the market index and lender margin."}},
+    {"@type": "Question", "name": "How much can I borrow with a HELOC?", "acceptedAnswer": {"@type": "Answer", "text": "Many lenders limit total home loan debt to a percentage of the home's appraised value, often 80% to 85% loan-to-value. This calculator estimates available credit as home value times your chosen CLTV cap minus the existing mortgage balance. Actual approval depends on the lender, credit, income, home appraisal, and local rules."}},
+    {"@type": "Question", "name": "Does this calculator include HELOC fees or early-closing penalties?", "acceptedAnswer": {"@type": "Answer", "text": "No. Lenders may charge closing costs, annual fees, appraisal fees, or early-closing penalties during the first few years. Those amounts are not included, so your actual cost may be higher than the estimate shown."}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./index.html" aria-label="JY Payoff home">
+      <span class="brand-mark" aria-hidden="true">JY</span>
+      <span>Payoff &amp; Retirement<small>by JYPLAYGAME</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="./index.html">Home</a>
+      <a href="./401k-calculator.html">401(k)</a>
+      <a href="./roth-ira-calculator.html">Roth IRA</a>
+      <a href="./credit-card-payoff.html">Debt payoff</a>
+      <a href="./heloc-calculator.html" aria-current="page">HELOC</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="container tool-shell">
+  <div class="tool-head">
+    <h1>HELOC Draw &amp; Repayment Calculator</h1>
+    <p class="lede">Estimate your line of credit, the interest-only payment during the draw period, the principal-and-interest payment when repayment begins, and how a +1% or +2% rate increase would affect your budget.</p>
+    <div class="meta-row">
+      <span class="pill">Rate stress test</span>
+      <span class="pill ok">No sign-up</span>
+      <span class="reviewed">Last reviewed: December 2026</span>
+    </div>
+  </div>
+  <p class="trust-line">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-2.9 8.1-7 10-4.1-1.9-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+    <span><strong>100% private — all calculations run in your browser, nothing leaves your device.</strong></span>
+  </p>
+
+  <div class="tool-layout">
+    <section class="panel" aria-label="HELOC inputs">
+      <div class="panel-head"><h2>Your HELOC details</h2><span class="pill">Scenario</span></div>
+      <div class="field-row">
+        <div class="field">
+          <label for="homeValue">Home value</label>
+          <div class="input-wrap has-prefix"><span class="prefix">$</span><input id="homeValue" type="number" min="0" step="5000" value="450000" inputmode="decimal"></div>
+        </div>
+        <div class="field">
+          <label for="mortgageBalance">Mortgage balance</label>
+          <div class="input-wrap has-prefix"><span class="prefix">$</span><input id="mortgageBalance" type="number" min="0" step="5000" value="250000" inputmode="decimal"></div>
+        </div>
+      </div>
+      <div class="field">
+        <label for="maxCltv">Lender's max CLTV cap <span class="hint">combined loan-to-value</span></label>
+        <div class="input-wrap has-suffix"><input id="maxCltv" type="number" min="50" max="100" step="1" value="80" inputmode="decimal"><span class="suffix">%</span></div>
+      </div>
+      <div class="field">
+        <label for="drawAmount">HELOC draw amount <span class="hint">outstanding balance</span></label>
+        <div class="input-wrap has-prefix"><span class="prefix">$</span><input id="drawAmount" type="number" min="0" step="1000" value="50000" inputmode="decimal"></div>
+      </div>
+      <div class="preset-row"><button type="button" class="preset-btn" id="useAvailableBtn">Use estimated available credit</button></div>
+
+      <div class="field">
+        <label for="rate">Starting APR <span class="hint">variable rate assumed fixed in projection</span></label>
+        <div class="input-wrap has-suffix"><input id="rate" type="number" min="0" max="30" step="0.1" value="7.5" inputmode="decimal"><span class="suffix">%</span></div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="drawYears">Draw period</label>
+          <div class="input-wrap has-suffix"><input id="drawYears" type="number" min="0" max="20" step="1" value="10" inputmode="numeric"><span class="suffix">yrs</span></div>
+        </div>
+        <div class="field">
+          <label for="repayYears">Repayment period</label>
+          <div class="input-wrap has-suffix"><input id="repayYears" type="number" min="1" max="40" step="1" value="20" inputmode="numeric"><span class="suffix">yrs</span></div>
+        </div>
+      </div>
+      <p class="note">Model assumes the full draw amount is taken at the start, interest-only payments during the draw period, and fully amortizing principal-and-interest payments during repayment. No fees, closing costs, or additional draws are included.</p>
+    </section>
+
+    <section class="result-column" aria-label="HELOC results">
+      <div id="helocInsight" class="note ok" role="status"></div>
+      <div class="result-hero">
+        <div class="label" id="helocHeroLabel">Monthly repayment payment (principal &amp; interest)</div>
+        <div class="big" id="helocRepay" data-testid="heloc-repayment">$0</div>
+        <div class="sub" id="helocSub"></div>
+        <div class="hero-pills" id="helocPills"></div>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat"><div class="label">Estimated available credit</div><div class="value" id="statAvailable" data-testid="heloc-available">$0</div><div class="note" id="statAvailableNote"></div></div>
+        <div class="stat"><div class="label">Draw-period payment</div><div class="value" id="statDrawPay" data-testid="heloc-draw-payment">$0</div><div class="note">interest-only, per month</div></div>
+        <div class="stat"><div class="label">Repayment payment</div><div class="value" id="statRepayPay">$0</div><div class="note" id="statRepayNote"></div></div>
+        <div class="stat"><div class="label">Total interest over life</div><div class="value" id="statTotalInterest" data-testid="heloc-total-interest">$0</div><div class="note">draw + repayment, base rate</div></div>
+        <div class="stat"><div class="label">Repayment at +1%</div><div class="value" id="statPlus1">$0</div><div class="note" id="statPlus1Note"></div></div>
+        <div class="stat"><div class="label">Repayment at +2%</div><div class="value" id="statPlus2">$0</div><div class="note" id="statPlus2Note"></div></div>
+      </div>
+
+      <div class="chart-card">
+        <div class="chart-head">
+          <div><h2>Monthly payment by rate scenario</h2><p class="chart-sub">Draw-period interest-only vs repayment-period principal &amp; interest</p></div>
+        </div>
+        <div id="helocChart" class="chart" role="img" aria-label="Grouped bar chart comparing draw-period and repayment-period monthly payments at the base rate, plus 1%, and plus 2%"></div>
+        <div class="legend" aria-hidden="true">
+          <span><i style="background:#f59e0b"></i>Draw period (interest-only)</span>
+          <span><i style="background:#0f766e"></i>Repayment period (P&amp;I)</span>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <div class="table-head">
+          <div><h2>Rate stress test</h2><p class="table-sub">Higher rate assumed for the entire draw and repayment periods</p></div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Scenario</th><th>Draw payment / mo</th><th>Repayment P&amp;I / mo</th><th>Increase vs base</th><th>Total interest</th><th>Total paid</th></tr></thead>
+            <tbody id="helocStressBody"></tbody>
+          </table>
+        </div>
+        <p class="table-note">Total paid includes the draw amount plus interest. Payments do not happen at the same time: draw-period payments occur first, then repayment payments replace them.</p>
+      </div>
+
+      <div class="table-card">
+        <div class="table-head">
+          <div><h2>Repayment schedule at base rate</h2><p class="table-sub">Yearly totals during the fully amortizing repayment period</p></div>
+        </div>
+        <div class="table-wrap scroll-y">
+          <table>
+            <thead><tr><th>Repayment year</th><th>Payments</th><th>Interest</th><th>Principal</th><th>Ending balance</th></tr></thead>
+            <tbody id="helocScheduleBody"></tbody>
+          </table>
+        </div>
+        <p class="table-note">Illustrative amortization at the starting APR. A real HELOC is variable-rate and may also allow interest-only or other payment structures during repayment.</p>
+      </div>
+    </section>
+  </div>
+
+  <section class="section guide">
+    <div class="guide-grid">
+      <article class="prose">
+        <h2>How the HELOC draw &amp; repayment calculator works</h2>
+        <p>A home equity line of credit (HELOC) usually has two phases. During the <strong>draw period</strong>, you can borrow against the line, and many lenders require only interest payments. When the draw period ends, the remaining balance enters the <strong>repayment period</strong>, where payments cover both principal and interest over a set number of years. The shift from interest-only to fully amortizing is the main payment shock to plan for.</p>
+
+        <h3>Estimating available credit</h3>
+        <p>Lenders commonly limit total mortgage debt to a percentage of the home's value, called the combined loan-to-value (CLTV) ratio. This calculator estimates your line using:</p>
+        <div class="formula">Available credit = Home value × CLTV cap − Existing mortgage balance</div>
+        <p>With a $450,000 home, a $250,000 mortgage, and an 80% cap, the estimate is $360,000 − $250,000 = <strong>$110,000</strong>. Lenders often allow 80% to 85%, and actual approval depends on credit, income, appraisal, and the lender's guidelines.</p>
+
+        <h3>Draw-period and repayment formulas</h3>
+        <p>The model assumes the entire draw amount is outstanding for the whole draw period and the rate stays at the base APR unless you look at a stress scenario.</p>
+        <div class="formula">Interest-only draw payment = Draw amount × APR ÷ 12<br>P&amp;I payment = P × r ÷ (1 − (1 + r)<sup>−n</sup>)<br>where P = draw amount, r = APR ÷ 12, n = repayment months</div>
+        <p>Total interest is the sum of all draw-period interest and repayment-period interest. The +1% and +2% stress tests add those amounts to the starting APR for the whole projection. A 7.5% HELOC becomes 8.5% or 9.5%, so the repayment payment and total interest both rise. Real HELOC rates are variable and typically tied to a benchmark index plus a lender margin.</p>
+
+        <h3>What the estimate leaves out</h3>
+        <p>The calculator does not model gradual draws, optional principal payments during the draw period, rate changes over time, closing costs, annual fees, appraisal fees, or early-closing penalties. It also does not determine whether HELOC interest is tax-deductible; that depends on how the funds are used and current tax law. A HELOC is secured by your home, so a lender can foreclose if you fail to repay it.</p>
+
+        <h3>Common mistakes to avoid</h3>
+        <ul>
+          <li><strong>Budgeting only the interest-only payment.</strong> Make sure you can afford the fully amortizing payment before you draw, not just the lower draw-period amount.</li>
+          <li><strong>Using the maximum line.</strong> Borrowing to the top of a lender's CLTV cap leaves little cushion if home values fall or rates rise.</li>
+          <li><strong>Forgetting the end of the draw period.</strong> Mark the month the draw period ends and confirm the lender's actual repayment term and payment rules.</li>
+          <li><strong>Ignoring fees.</strong> Some lenders waive closing costs but charge an early-closing penalty if you repay or close the line within two or three years.</li>
+        </ul>
+
+        <h2>Frequently asked questions</h2>
+        <div class="faq">
+          <details open><summary>How are HELOC payments calculated during the draw period?</summary><div class="faq-a"><p>Many HELOCs allow interest-only payments during the draw period. The monthly payment is the outstanding balance multiplied by the annual percentage rate divided by 12. This calculator assumes the full draw amount is taken at the start of the draw period and stays outstanding until repayment begins.</p></div></details>
+          <details><summary>What happens to my HELOC payment when the repayment period starts?</summary><div class="faq-a"><p>At the end of the draw period, the outstanding balance is typically amortized over the remaining repayment term. The payment switches from interest-only to principal and interest, so it usually rises. This calculator uses a fully amortizing monthly payment over the repayment years you enter.</p></div></details>
+          <details><summary>How do the +1% and +2% stress tests work?</summary><div class="faq-a"><p>The stress tests add 1 and 2 percentage points to the starting APR and hold that higher rate through both the draw and repayment periods. They show how a variable-rate HELOC's monthly payments and total interest could change if rates rise. Real HELOC rates can move up or down with the market index and lender margin.</p></div></details>
+          <details><summary>How much can I borrow with a HELOC?</summary><div class="faq-a"><p>Many lenders limit total home loan debt to a percentage of the home's appraised value, often 80% to 85% loan-to-value. This calculator estimates available credit as home value times your chosen CLTV cap minus the existing mortgage balance. Actual approval depends on the lender, credit, income, home appraisal, and local rules.</p></div></details>
+          <details><summary>Does this calculator include HELOC fees or early-closing penalties?</summary><div class="faq-a"><p>No. Lenders may charge closing costs, annual fees, appraisal fees, or early-closing penalties during the first few years. Those amounts are not included, so your actual cost may be higher than the estimate shown.</p></div></details>
+        </div>
+
+        <p class="disclaimer"><strong>Educational estimate, not a loan offer or financial advice.</strong> HELOC rates are usually variable, and actual payments depend on your lender's index, margin, fees, draw schedule, and repayment terms. A HELOC is secured by your home. Compare offers from multiple lenders and read all loan documents before borrowing.</p>
+        <ul class="sources">
+          <li>Consumer Financial Protection Bureau: <a href="https://www.consumerfinance.gov/consumer-tools/mortgages/" target="_blank" rel="noopener">Mortgages — home equity and loan resources</a></li>
+          <li>Consumer Financial Protection Bureau: <a href="https://www.consumerfinance.gov/owning-a-home/" target="_blank" rel="noopener">Owning a Home — loan option guides</a></li>
+        </ul>
+      </article>
+      <aside class="guide-aside" aria-label="Related tools">
+        <div class="aside-card">
+          <div class="mini-label">Month-one interest at 7.5%</div>
+          <div class="mini-stat">0.625%</div>
+          <p class="note" style="margin:4px 0 0">of the outstanding balance per month. At 9.5%, the monthly rate rises to 0.792%.</p>
+        </div>
+        <div class="aside-card">
+          <h3>Related calculators</h3>
+          <ul>
+            <li><a href="./credit-card-payoff.html">Multi-card debt payoff comparison</a></li>
+            <li><a href="./401k-calculator.html">2027 401(k) &amp; employer match</a></li>
+            <li><a href="./roth-ira-calculator.html">Roth IRA growth &amp; tax-free advantage</a></li>
+          </ul>
+        </div>
+        <div class="aside-card dark">
+          <h3>Your data stays here</h3>
+          <p>100% private — all calculations run in your browser, nothing leaves your device.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">JY</span><span>Payoff &amp; Retirement<small>by JYPLAYGAME</small></span></a>
+      <p>Free, private US finance calculators with visible assumptions and 2027 official limits. Operated by JYPLAYGAME.</p>
+      <p style="font-size:.78rem">100% private — all calculations run in your browser, nothing leaves your device.</p>
+    </div>
+    <div class="footer-links" aria-label="Footer links">
+      <a href="./401k-calculator.html">401(k) calculator</a>
+      <a href="./roth-ira-calculator.html">Roth IRA calculator</a>
+      <a href="./credit-card-payoff.html">Debt payoff calculator</a>
+      <a href="./heloc-calculator.html">HELOC calculator</a>
+      <a href="./about.html">About</a>
+      <a href="./privacy.html">Privacy</a>
+      <a href="./terms.html">Terms</a>
+      <a href="./contact.html">Contact</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span data-year>2026</span> JY Payoff · Operated by JYPLAYGAME</span>
+    <span>Educational estimates only · Not financial advice</span>
+  </div>
+</footer>
+
+<script src="./assets/site.js"></script>
+<script>
+(function () {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const ids = ["homeValue", "mortgageBalance", "maxCltv", "drawAmount", "rate", "drawYears", "repayYears"];
+
+  function piPayment(principal, annualRatePct, months) {
+    if (principal <= 0 || months <= 0) return 0;
+    const r = annualRatePct / 1200;
+    if (r <= 0) return principal / months;
+    return principal * r / (1 - Math.pow(1 + r, -months));
+  }
+  function read() {
+    return {
+      homeValue: Math.max(0, JY.num($("homeValue").value, 0)),
+      mortgageBalance: Math.max(0, JY.num($("mortgageBalance").value, 0)),
+      maxCltv: JY.clamp(JY.num($("maxCltv").value, 80), 50, 100),
+      drawAmount: Math.max(0, JY.num($("drawAmount").value, 0)),
+      rate: JY.clamp(JY.num($("rate").value, 7.5), 0, 30),
+      drawYears: JY.clamp(Math.round(JY.num($("drawYears").value, 10)), 0, 20),
+      repayYears: JY.clamp(Math.round(JY.num($("repayYears").value, 20)), 1, 40)
+    };
+  }
+  function scenario(x, rate) {
+    const drawMonths = x.drawYears * 12;
+    const repayMonths = x.repayYears * 12;
+    const drawPay = x.drawAmount * rate / 1200;
+    const drawInterest = drawPay * drawMonths;
+    const repayPay = piPayment(x.drawAmount, rate, repayMonths);
+    const totalRepay = repayPay * repayMonths;
+    const repayInterest = Math.max(0, totalRepay - x.drawAmount);
+    return {
+      rate, drawPay, drawInterest, repayPay, totalRepay, repayInterest,
+      totalInterest: drawInterest + repayInterest,
+      totalPaid: x.drawAmount + drawInterest + repayInterest,
+      firstRepayInterest: x.drawAmount * rate / 1200
+    };
+  }
+
+  function render() {
+    const x = read();
+    const available = Math.max(0, x.homeValue * x.maxCltv / 100 - x.mortgageBalance);
+    const base = scenario(x, x.rate);
+    const p1 = scenario(x, x.rate + 1);
+    const p2 = scenario(x, x.rate + 2);
+
+    $("helocHeroLabel").textContent = "Monthly repayment payment (principal & interest)";
+    $("helocRepay").textContent = JY.fmtUSD2(base.repayPay);
+    $("helocSub").textContent = "on a " + JY.fmtUSD(x.drawAmount) + " draw at " + x.rate.toFixed(2) + "% APR over " + x.repayYears + " repayment years, after " + x.drawYears + " draw years";
+    $("helocPills").innerHTML = "<span>Draw-period payment " + JY.fmtUSD2(base.drawPay) + "/mo</span><span>Total interest " + JY.fmtUSD(base.totalInterest) + "</span>";
+
+    $("statAvailable").textContent = JY.fmtUSD(available);
+    $("statAvailableNote").textContent = "at " + x.maxCltv + "% CLTV cap";
+    $("statDrawPay").textContent = JY.fmtUSD2(base.drawPay);
+    $("statRepayPay").textContent = JY.fmtUSD2(base.repayPay);
+    $("statRepayNote").textContent = "+" + JY.fmtUSD2(Math.max(0, base.repayPay - base.drawPay)) + " vs draw payment";
+    $("statTotalInterest").textContent = JY.fmtUSD(base.totalInterest);
+    $("statPlus1").textContent = JY.fmtUSD2(p1.repayPay);
+    $("statPlus1Note").textContent = "+" + JY.fmtUSD2(Math.max(0, p1.repayPay - base.repayPay)) + " / month vs base";
+    $("statPlus2").textContent = JY.fmtUSD2(p2.repayPay);
+    $("statPlus2Note").textContent = "+" + JY.fmtUSD2(Math.max(0, p2.repayPay - base.repayPay)) + " / month vs base";
+
+    const insight = $("helocInsight");
+    insight.className = "note";
+    if (x.drawAmount > available + 0.5) {
+      insight.classList.add("warn");
+      insight.textContent = "Your " + JY.fmtUSD(x.drawAmount) + " draw exceeds the estimated available credit of " + JY.fmtUSD(available) + " at the " + x.maxCltv + "% CLTV cap by " + JY.fmtUSD(x.drawAmount - available) + ". Check your lender's actual limit. The projection still uses the entered draw amount.";
+    } else if (x.drawAmount <= 0) {
+      insight.classList.add("warn");
+      insight.textContent = "Enter a draw amount greater than $0 to estimate HELOC payments and interest.";
+    } else {
+      insight.classList.add("ok");
+      insight.textContent = "Your " + JY.fmtUSD(x.drawAmount) + " draw is within the estimated " + JY.fmtUSD(available) + " available at the " + x.maxCltv + "% CLTV cap. A +2% rate increase would raise the repayment payment to " + JY.fmtUSD2(p2.repayPay) + " per month, " + JY.fmtUSD2(Math.max(0, p2.repayPay - base.repayPay)) + " more than the base scenario.";
+    }
+    if (x.drawAmount > 0 && x.maxCltv < 80) {
+      insight.textContent += " Your CLTV cap is conservative; many lenders allow 80–85%.";
+    }
+    if (x.drawAmount > 0 && base.repayPay > base.drawPay * 2) {
+      insight.textContent += " The repayment payment is more than twice the draw-period payment, so budget for the step-up before drawing.";
+    }
+
+    const labels = ["Base " + x.rate.toFixed(2) + "%", "+1% (" + (x.rate + 1).toFixed(2) + "%)", "+2% (" + (x.rate + 2).toFixed(2) + "%)"];
+    const sc = [base, p1, p2];
+    JY.groupedBars($("helocChart"), {
+      labels: labels,
+      ariaLabel: "Monthly HELOC payment at the base rate, plus 1 percent, and plus 2 percent, showing draw-period interest-only and repayment-period principal and interest",
+      series: [
+        { name: "Draw period (interest-only)", color: "#f59e0b", values: sc.map(s => s.drawPay) },
+        { name: "Repayment period (P&I)", color: "#0f766e", values: sc.map(s => s.repayPay) }
+      ]
+    });
+
+    $("helocStressBody").innerHTML = sc.map(function (s, i) {
+      const inc = i === 0 ? "—" : "+" + JY.fmtUSD2(Math.max(0, s.repayPay - base.repayPay)) + " (+" + (base.repayPay > 0 ? (Math.max(0, s.repayPay - base.repayPay) / base.repayPay * 100).toFixed(1) : "0.0") + "%)";
+      return "<tr><td class=\"strong\">" + labels[i] + "</td><td>" + JY.fmtUSD2(s.drawPay) + "</td><td>" + JY.fmtUSD2(s.repayPay) + "</td><td>" + inc + "</td><td>" + JY.fmtUSD(s.totalInterest) + "</td><td>" + JY.fmtUSD(s.totalPaid) + "</td></tr>";
+    }).join("");
+
+    // Base-rate yearly repayment amortization
+    const r = x.rate / 1200;
+    let bal = x.drawAmount;
+    const rows = [];
+    let totalPay = 0, totalInt = 0, totalPrin = 0;
+    const months = x.repayYears * 12;
+    for (let m = 1; m <= months; m++) {
+      const int = bal * r;
+      let princ = base.repayPay - int;
+      if (princ > bal) princ = bal;
+      if (princ < 0) princ = 0;
+      const pay = int + princ;
+      bal = Math.max(0, bal - princ);
+      totalPay += pay; totalInt += int; totalPrin += princ;
+      if (m % 12 === 0 || m === months) {
+        rows.push('<tr><td>Year ' + Math.ceil(m / 12) + '</td><td>' + JY.fmtUSD(totalPay) + '</td><td>' + JY.fmtUSD(totalInt) + '</td><td>' + JY.fmtUSD(totalPrin) + '</td><td class="strong">' + JY.fmtUSD(bal) + '</td></tr>');
+        totalPay = 0; totalInt = 0; totalPrin = 0;
+      }
+    }
+    $("helocScheduleBody").innerHTML = rows.join("");
+  }
+
+  ids.forEach(function (id) { $(id).addEventListener("input", render); });
+  $("useAvailableBtn").addEventListener("click", function () {
+    const x = read();
+    const available = Math.max(0, Math.floor(x.homeValue * x.maxCltv / 100 - x.mortgageBalance));
+    $("drawAmount").value = available;
+    render();
+  });
+  render();
+})();
+</script>
+</body>
+</html>
