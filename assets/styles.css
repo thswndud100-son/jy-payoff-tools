@@ -279,6 +279,7 @@ td.strong { font-weight: 750; color: var(--navy); }
 .footer-bottom { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line-soft); display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: .75rem; color: var(--muted-2); }
 
 /* Misc */
+[hidden] { display: none !important; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 .mt-0 { margin-top: 0; } .mb-0 { margin-bottom: 0; }
 .center { text-align: center; }
@@ -319,6 +320,23 @@ td.strong { font-weight: 750; color: var(--navy); }
   .cta-band { padding: 20px; }
   .footer-links { gap: 6px 12px; }
 }
+/* Guide articles */
+.crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; font-size: .8rem; color: var(--muted); margin: 4px 0 14px; }
+.crumbs a { color: var(--muted); text-decoration: none; font-weight: 600; }
+.crumbs a:hover { color: var(--brand-dark); text-decoration: underline; }
+.crumbs .sep { color: var(--muted-2); }
+.summary-box { background: linear-gradient(160deg, #f1fbf8, #ffffff 72%); border: 1px solid #bfe3dc; border-left: 4px solid var(--brand); border-radius: 14px; padding: 18px 20px; margin: 0 0 18px; box-shadow: var(--shadow); }
+.summary-box .summary-kicker { display: inline-flex; align-items: center; gap: 6px; font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--brand-dark); margin-bottom: 6px; }
+.summary-box h2 { font-size: 1.08rem; margin: 0 0 8px; }
+.summary-box ul { margin: 0; padding-left: 1.15em; }
+.summary-box li { font-size: .93rem; color: #2c4058; margin-bottom: 5px; }
+.summary-box li:last-child { margin-bottom: 0; }
+.summary-box strong { color: var(--navy); }
+.prose .table-wrap { margin: 12px 0 16px; }
+.prose .table-wrap td, .prose .table-wrap th { white-space: normal; }
+.prose .table-wrap td.strong { font-weight: 750; color: var(--navy); }
+.prose table.text-left th, .prose table.text-left td { text-align: left; }
+.prose table.text-left td:first-child { font-weight: 650; color: var(--navy); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }

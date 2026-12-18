@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auto Loan Payoff Calculator — Extra Payment Interest Savings | JY Payoff</title>
+<meta name="description" content="Free auto loan payoff calculator. Enter your loan amount, APR, term, and extra monthly payment to see interest saved, months shaved off, payoff date, amortization schedule, and comparison chart.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="canonical" href="https://payoff.jyplaygame.com/auto-loan-payoff-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JY Payoff">
+<meta property="og:title" content="Auto Loan Payoff Calculator — Extra Payment Interest Savings">
+<meta property="og:description" content="See how much interest an extra monthly auto loan payment saves, how many months it shaves off, and your new payoff date.">
+<meta property="og:url" content="https://payoff.jyplaygame.com/auto-loan-payoff-calculator.html">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230f766e'/%3E%3Cpath d='M20 17h14c8 0 13 4.5 13 11.5S42 40 34 40h-6v9h-8V17zm8 7v9h6c3.4 0 5-1.5 5-4.5S37.4 24 34 24h-6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./assets/styles.css">
+<meta name="google-adsense-account" content="ca-pub-4484121394056624">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4484121394056624" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://payoff.jyplaygame.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Auto Loan Payoff Calculator", "item": "https://payoff.jyplaygame.com/auto-loan-payoff-calculator.html"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "How does an extra auto loan payment save interest?", "acceptedAnswer": {"@type": "Answer", "text": "Most auto loans use simple interest calculated on the remaining balance each month. An extra payment reduces principal, so every later month charges interest on a smaller balance. The calculator shows the interest saved and the months shaved off compared with making only the scheduled payment."}},
+    {"@type": "Question", "name": "Where does my extra auto loan payment go?", "acceptedAnswer": {"@type": "Answer", "text": "This calculator applies the extra amount to principal each month on top of your scheduled payment, starting with your next payment. Confirm with your lender that extra payments are applied to principal rather than prepaid interest or a future installment."}},
+    {"@type": "Question", "name": "How is the payoff date estimated?", "acceptedAnswer": {"@type": "Answer", "text": "The payoff date adds the number of monthly payments to the current month, assuming the first payment is due next month. Lenders may calculate an exact payoff quote using your statement date and daily interest, so treat the date as an estimate."}},
+    {"@type": "Question", "name": "Does the calculator model refinancing?", "acceptedAnswer": {"@type": "Answer", "text": "No. It models your current loan with and without an extra monthly payment. To estimate a refinance, enter the new loan amount, new APR, and new term, then compare the results."}},
+    {"@type": "Question", "name": "Are there prepayment penalties on auto loans?", "acceptedAnswer": {"@type": "Answer", "text": "Most U.S. auto loans are simple-interest loans that let you pay extra without a penalty, but your contract sets the rules. Check your loan agreement or ask your lender before counting on extra payments."}},
+    {"@type": "Question", "name": "What if I pay extra only some months?", "acceptedAnswer": {"@type": "Answer", "text": "The calculator assumes the same extra amount every month. One-off extras still help, but the savings will be smaller than the steady monthly amount shown here. Run the numbers with a lower amount to see a conservative range."}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="./index.html" aria-label="JY Payoff home">
+      <span class="brand-mark" aria-hidden="true">JY</span>
+      <span>Payoff &amp; Retirement<small>by JYPLAYGAME</small></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="./index.html">Home</a>
+      <a href="./401k-calculator.html">401(k)</a>
+      <a href="./roth-ira-calculator.html">Roth IRA</a>
+      <a href="./credit-card-payoff.html">Debt payoff</a>
+      <a href="./auto-loan-payoff-calculator.html" aria-current="page">Auto loan</a>
+      <a href="./heloc-calculator.html">HELOC</a>
+      <a href="./index.html#guides">Guides</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="container tool-shell">
+  <div class="tool-head">
+    <h1>Auto Loan Payoff Calculator</h1>
+    <p class="lede">Enter your auto loan balance, APR, remaining term, and an extra monthly payment. See total interest saved, months shaved off, your new payoff date, a full amortization schedule, and a side-by-side chart.</p>
+    <div class="meta-row">
+      <span class="pill">Extra payment savings</span>
+      <span class="pill ok">CSV download</span>
+      <span class="pill ok">No sign-up</span>
+      <span class="reviewed">Last reviewed: December 2026</span>
+    </div>
+  </div>
+  <p class="trust-line">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#0f766e" stroke-width="2" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-2.9 8.1-7 10-4.1-1.9-7-5.4-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+    <span><strong>100% private — all calculations run in your browser, nothing leaves your device.</strong></span>
+  </p>
+
+  <div class="tool-layout">
+    <section class="panel" aria-label="Auto loan inputs">
+      <div class="panel-head"><h2>Your auto loan</h2><span class="pill">Simple interest</span></div>
+
+      <div class="field">
+        <label for="loanAmount">Current loan balance <span class="hint">payoff amount today</span></label>
+        <div class="input-wrap has-prefix"><span class="prefix">$</span><input id="loanAmount" type="number" min="0" step="500" value="32000" inputmode="decimal"></div>
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="apr">Interest rate <span class="hint">APR</span></label>
+          <div class="input-wrap has-suffix"><input id="apr" type="number" min="0" max="40" step="0.01" value="7.25" inputmode="decimal"><span class="suffix">%</span></div>
+        </div>
+        <div class="field">
+          <label for="termMonths">Remaining term <span class="hint">months</span></label>
+          <div class="input-wrap has-suffix"><input id="termMonths" type="number" min="1" max="360" step="1" value="60" inputmode="numeric"><span class="suffix">mo</span></div>
+        </div>
+      </div>
+
+      <div class="label" style="font-size:.78rem;color:var(--muted);font-weight:650;margin-bottom:5px">Common terms</div>
+      <div class="preset-row" aria-label="Common loan term presets">
+        <button type="button" class="preset-btn" data-term="36">36 mo</button>
+        <button type="button" class="preset-btn" data-term="48">48 mo</button>
+        <button type="button" class="preset-btn" data-term="60">60 mo</button>
+        <button type="button" class="preset-btn" data-term="72">72 mo</button>
+        <button type="button" class="preset-btn" data-term="84">84 mo</button>
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="field">
+        <label for="extraPayment">Extra monthly payment <span class="hint">on top of the scheduled payment</span></label>
+        <div class="input-wrap has-prefix"><span class="prefix">$</span><input id="extraPayment" type="number" min="0" step="25" value="100" inputmode="decimal"></div>
+      </div>
+      <div class="preset-row" aria-label="Extra payment presets">
+        <button type="button" class="preset-btn" data-extra="0">$0</button>
+        <button type="button" class="preset-btn" data-extra="50">$50</button>
+        <button type="button" class="preset-btn" data-extra="100">$100</button>
+        <button type="button" class="preset-btn" data-extra="200">$200</button>
+        <button type="button" class="preset-btn" data-extra="300">$300</button>
+      </div>
+      <p class="note">The extra amount is added to your scheduled payment every month and applied to principal. Check your lender's rules on how extra payments are applied.</p>
+      <div id="loanNote" class="note warn" style="margin-top:12px" hidden></div>
+    </section>
+
+    <section class="result-column" aria-label="Auto loan payoff results">
+      <div id="loanInsight" class="note ok" role="status"></div>
+
+      <div class="result-hero">
+        <div class="label" id="heroLabel">Interest saved with your extra payment</div>
+        <div class="big" id="interestSaved" data-testid="interest-saved">$0</div>
+        <div class="sub" id="heroSub"></div>
+        <div class="hero-pills" id="heroPills"></div>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat"><div class="label">Monthly payment</div><div class="value" id="statPayment" data-testid="monthly-payment">$0</div><div class="note" id="statPaymentNote"></div></div>
+        <div class="stat"><div class="label">Payoff time with extra</div><div class="value" id="statPayoffTime" data-testid="payoff-time">—</div><div class="note" id="statPayoffTimeNote"></div></div>
+        <div class="stat"><div class="label">Estimated payoff date</div><div class="value" id="statPayoffDate" data-testid="payoff-date">—</div><div class="note">from next payment</div></div>
+        <div class="stat"><div class="label">Months saved</div><div class="value" id="statMonthsSaved" data-testid="months-saved">0</div><div class="note" id="statMonthsSavedNote"></div></div>
+        <div class="stat"><div class="label">Total interest with extra</div><div class="value" id="statInterestWith" data-testid="plan-interest">$0</div><div class="note" id="statInterestWithNote"></div></div>
+        <div class="stat"><div class="label">Total paid with extra</div><div class="value" id="statTotalPaid" data-testid="total-paid">$0</div><div class="note">principal + interest</div></div>
+      </div>
+
+      <div class="comparison-grid" id="planCompare" aria-label="Payoff plan comparison"></div>
+
+      <div class="chart-card">
+        <div class="chart-head">
+          <div><h2>Remaining balance over time</h2><p class="chart-sub">Scheduled payment vs. your extra monthly payment</p></div>
+        </div>
+        <div id="balanceChart" class="chart" role="img" aria-label="Line chart comparing remaining auto loan balance over time with the scheduled payment and with the extra monthly payment"></div>
+        <div class="legend" aria-hidden="true">
+          <span><i style="background:#94a3b8"></i>Scheduled payment only</span>
+          <span><i style="background:#0f766e"></i>With extra payment</span>
+        </div>
+      </div>
+
+      <div class="chart-card">
+        <div class="chart-head">
+          <div><h2>Total interest comparison</h2><p class="chart-sub">Interest paid over the life of the loan under each plan</p></div>
+        </div>
+        <div id="interestChart" class="chart" role="img" aria-label="Bar chart comparing total interest for the scheduled payment, your extra payment plan, and an extra $50 more per month"></div>
+      </div>
+
+      <div class="table-card">
+        <div class="table-head">
+          <div><h2>Amortization schedule</h2><p class="table-sub" id="scheduleSub">With extra payment</p></div>
+          <button type="button" class="btn btn-secondary btn-sm" id="downloadCsvBtn">Download CSV</button>
+        </div>
+        <div class="strategy-tabs" role="group" aria-label="Choose schedule to display">
+          <button type="button" class="strategy-tab" data-plan="plan" aria-pressed="true">With extra payment</button>
+          <button type="button" class="strategy-tab" data-plan="base" aria-pressed="false">Scheduled only</button>
+        </div>
+        <div class="table-wrap scroll-y" style="margin-top:10px">
+          <table>
+            <thead><tr><th>Month</th><th>Payment</th><th>Interest</th><th>Principal</th><th>Remaining balance</th></tr></thead>
+            <tbody id="scheduleBody"></tbody>
+          </table>
+        </div>
+        <div class="table-note" style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
+          <span id="scheduleNote"></span>
+          <button type="button" class="btn btn-secondary btn-sm" id="showAllBtn" hidden>Show all months</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="section guide">
+    <div class="guide-grid">
+      <article class="prose">
+        <h2>How the auto loan payoff calculator works</h2>
+        <p>An auto loan is usually a simple-interest installment loan: each month, interest is charged on the remaining balance, and the rest of your payment reduces principal. Because interest is charged only on what you still owe, every extra dollar of principal cuts the interest charged in all later months. This calculator compares your scheduled payment with the same loan plus an extra monthly payment, side by side.</p>
+
+        <h3>Formulas and assumptions</h3>
+        <p>First, the tool computes your scheduled monthly payment from the balance, APR, and remaining term:</p>
+        <div class="formula">r = APR ÷ 100 ÷ 12<br>Scheduled payment = Balance × r ÷ (1 − (1 + r)<sup>−n</sup>)</div>
+        <p>Then it runs the loan month by month. With an extra payment, the monthly payment becomes the scheduled payment plus your extra amount, capped at the balance plus that month's interest:</p>
+        <div class="formula">Interest = Balance × r<br>Principal = Payment − Interest<br>New balance = Balance − Principal</div>
+        <p>The model assumes a fixed APR for the life of the loan, no new charges, no late fees, and that the extra amount is applied to principal every month starting with your next payment. The payoff date adds the number of payments to the current month. It is an estimate: lenders calculate exact payoff quotes using statement dates and daily interest.</p>
+
+        <h3>Reading the results</h3>
+        <p>The hero figure is the interest saved compared with making only the scheduled payment. Months saved is the difference between the original term and the new payoff time. The comparison cards show the scheduled plan, your plan, and what happens if you add $50 more each month. The line chart tracks the remaining balance under both plans, the bar chart compares lifetime interest, and the amortization table lists each month's payment, interest, principal, and remaining balance for whichever plan you select. You can download the full schedule as a CSV file.</p>
+
+        <h3>What the model leaves out</h3>
+        <p>It does not include sales tax, title and registration fees, dealer add-ons, insurance, gap coverage, or late fees, and it does not model a variable rate, deferment, or refinancing. Some lenders apply extra payments to future installments instead of principal, or require you to request principal-only payments; check your loan agreement or ask your lender so the extra money does what you expect.</p>
+
+        <h3>Common mistakes to avoid</h3>
+        <ul>
+          <li><strong>Stretching the term to lower the payment.</strong> A 72- or 84-month loan can lower the monthly bill while adding far more interest. Compare total interest, not just the payment.</li>
+          <li><strong>Never checking the APR or balance.</strong> Use the current payoff amount from your lender, not the original sticker price or loan amount.</li>
+          <li><strong>Relying on payments you cannot sustain.</strong> Try a smaller extra amount you can keep every month; consistency matters more than one large payment.</li>
+          <li><strong>Draining your emergency savings.</strong> Keep a small cash buffer before sending every spare dollar to the car loan.</li>
+        </ul>
+
+        <h2>Frequently asked questions</h2>
+        <div class="faq">
+          <details open><summary>How does an extra auto loan payment save interest?</summary><div class="faq-a"><p>Most auto loans use simple interest calculated on the remaining balance each month. An extra payment reduces principal, so every later month charges interest on a smaller balance. The calculator shows the interest saved and the months shaved off compared with making only the scheduled payment.</p></div></details>
+          <details><summary>Where does my extra auto loan payment go?</summary><div class="faq-a"><p>This calculator applies the extra amount to principal each month on top of your scheduled payment, starting with your next payment. Confirm with your lender that extra payments are applied to principal rather than prepaid interest or a future installment.</p></div></details>
+          <details><summary>How is the payoff date estimated?</summary><div class="faq-a"><p>The payoff date adds the number of monthly payments to the current month, assuming the first payment is due next month. Lenders may calculate an exact payoff quote using your statement date and daily interest, so treat the date as an estimate.</p></div></details>
+          <details><summary>Does the calculator model refinancing?</summary><div class="faq-a"><p>No. It models your current loan with and without an extra monthly payment. To estimate a refinance, enter the new loan amount, new APR, and new term, then compare the results.</p></div></details>
+          <details><summary>Are there prepayment penalties on auto loans?</summary><div class="faq-a"><p>Most U.S. auto loans are simple-interest loans that let you pay extra without a penalty, but your contract sets the rules. Check your loan agreement or ask your lender before counting on extra payments.</p></div></details>
+          <details><summary>What if I pay extra only some months?</summary><div class="faq-a"><p>The calculator assumes the same extra amount every month. One-off extras still help, but the savings will be smaller than the steady monthly amount shown here. Run the numbers with a lower amount to see a conservative range.</p></div></details>
+        </div>
+
+        <p class="disclaimer"><strong>Educational estimate, not financial advice.</strong> Results assume a fixed APR, no fees or new charges, and the simplified amortization rules described above. Your loan agreement and lender control how payments are applied. Confirm your payoff amount and prepayment terms with your lender before making changes.</p>
+        <ul class="sources">
+          <li>Consumer Financial Protection Bureau: <a href="https://www.consumerfinance.gov/consumer-tools/auto-loans/" target="_blank" rel="noopener">Auto loans — tools and resources</a></li>
+          <li>Federal Trade Commission: <a href="https://consumer.ftc.gov/articles/buying-used-car" target="_blank" rel="noopener">Buying a used car</a></li>
+        </ul>
+      </article>
+      <aside class="guide-aside" aria-label="Related tools">
+        <div class="aside-card">
+          <div class="mini-label">Interest is charged monthly on</div>
+          <div class="mini-stat">APR ÷ 12</div>
+          <p class="note" style="margin:4px 0 0">Every extra dollar that reduces principal stops earning interest in every remaining month.</p>
+        </div>
+        <div class="aside-card">
+          <h3>Related calculators</h3>
+          <ul>
+            <li><a href="./credit-card-payoff.html">Multi-card credit card payoff</a></li>
+            <li><a href="./401k-calculator.html">2027 401(k) &amp; employer match</a></li>
+            <li><a href="./roth-ira-calculator.html">Roth IRA growth &amp; tax-free advantage</a></li>
+            <li><a href="./heloc-calculator.html">HELOC draw &amp; repayment stress test</a></li>
+          </ul>
+        </div>
+        <div class="aside-card">
+          <h3>Related guides</h3>
+          <ul>
+            <li><a href="./debt-snowball-vs-avalanche-guide.html">Debt Snowball vs. Debt Avalanche</a></li>
+            <li><a href="./2027-401k-roth-ira-limits-guide.html">2027 401(k) &amp; Roth IRA limits</a></li>
+          </ul>
+        </div>
+        <div class="aside-card dark">
+          <h3>Your data stays here</h3>
+          <p>100% private — all calculations run in your browser, nothing leaves your device.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">JY</span><span>Payoff &amp; Retirement<small>by JYPLAYGAME</small></span></a>
+      <p>Free, private US finance calculators with visible assumptions and 2027 official limits. Operated by JYPLAYGAME.</p>
+      <p style="font-size:.78rem">100% private — all calculations run in your browser, nothing leaves your device.</p>
+    </div>
+    <div class="footer-links" aria-label="Footer links">
+      <a href="./401k-calculator.html">401(k) calculator</a>
+      <a href="./roth-ira-calculator.html">Roth IRA calculator</a>
+      <a href="./credit-card-payoff.html">Debt payoff calculator</a>
+      <a href="./auto-loan-payoff-calculator.html">Auto loan payoff calculator</a>
+      <a href="./heloc-calculator.html">HELOC calculator</a>
+      <a href="./2027-401k-roth-ira-limits-guide.html">2027 limits guide</a>
+      <a href="./debt-snowball-vs-avalanche-guide.html">Snowball vs. Avalanche guide</a>
+      <a href="./about.html">About</a>
+      <a href="./privacy.html">Privacy</a>
+      <a href="./terms.html">Terms</a>
+      <a href="./contact.html">Contact</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span data-year>2026</span> JY Payoff · Operated by JYPLAYGAME</span>
+    <span>Educational estimates only · Not financial advice</span>
+  </div>
+</footer>
+
+<script src="./assets/site.js"></script>
+<script>
+(function () {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const MAX_MONTHS = 1200;
+  let selectedPlan = "plan";
+  let showAllRows = false;
+
+  function fmtMonths(m) {
+    if (!(m > 0)) return "0 mo";
+    const y = Math.floor(m / 12), rem = m % 12;
+    if (y && rem) return y + " yr " + rem + " mo";
+    if (y) return y + " yr";
+    return rem + " mo";
+  }
+  function payoffDate(m) {
+    if (!(m > 0)) return "—";
+    const d = new Date();
+    d.setDate(1);
+    d.setMonth(d.getMonth() + m);
+    return new Intl.DateTimeFormat("en-US", { month: "short", year: "numeric" }).format(d);
+  }
+  function scheduledPayment(amount, apr, n) {
+    if (!(amount > 0) || !(n > 0)) return 0;
+    const r = Math.max(0, apr) / 1200;
+    if (r === 0) return amount / n;
+    return amount * r / (1 - Math.pow(1 + r, -n));
+  }
+  function amortize(amount, apr, n, extra, basePay) {
+    const r = Math.max(0, apr) / 1200;
+    const pmt = basePay + Math.max(0, extra);
+    let balance = Math.max(0, amount);
+    let totalInterest = 0, totalPaid = 0, months = 0;
+    const schedule = [];
+    if (!(balance > 0.005) || !(basePay > 0) || !(pmt > 0)) {
+      return { months: 0, totalInterest: 0, totalPaid: 0, schedule: schedule, paidOff: true, payment: pmt };
+    }
+    while (balance > 0.005 && months < MAX_MONTHS) {
+      months++;
+      const interest = balance * r;
+      const payment = Math.min(balance + interest, pmt);
+      const principal = payment - interest;
+      balance = Math.max(0, balance - principal);
+      totalInterest += interest;
+      totalPaid += payment;
+      schedule.push({ month: months, payment: payment, interest: interest, principal: principal, remaining: balance });
+    }
+    return { months: months, totalInterest: totalInterest, totalPaid: totalPaid, schedule: schedule, paidOff: balance <= 0.01, payment: pmt };
+  }
+
+  function recalc() {
+    const amount = Math.max(0, JY.num($("loanAmount").value, 0));
+    const apr = JY.clamp(JY.num($("apr").value, 0), 0, 60);
+    const termRaw = JY.num($("termMonths").value, 0);
+    const extra = Math.max(0, JY.num($("extraPayment").value, 0));
+    const notes = [];
+    if (!(amount > 0)) notes.push("Enter a loan balance greater than $0 to see a payoff estimate.");
+    if (!(termRaw >= 1)) notes.push("Enter a remaining term of at least 1 month.");
+    $("loanNote").hidden = notes.length === 0;
+    $("loanNote").textContent = notes.join(" ");
+    const termValid = termRaw >= 1;
+    const n = termValid ? Math.max(1, Math.min(360, Math.round(termRaw))) : 0;
+
+    const basePay = scheduledPayment(amount, apr, n);
+    const base = amortize(amount, apr, n, 0, basePay);
+    const plan = amortize(amount, apr, n, extra, basePay);
+    const plusExtra = extra + 50;
+    const plus = amortize(amount, apr, n, plusExtra, basePay);
+
+    const saved = Math.max(0, base.totalInterest - plan.totalInterest);
+    const monthsSaved = Math.max(0, base.months - plan.months);
+    const hasLoan = amount > 0 && termValid && base.months > 0;
+    const totalPayment = basePay + extra;
+
+    // Hero
+    $("heroLabel").textContent = extra > 0 ? "Interest saved with your extra payment" : "Interest saved with an extra payment";
+    $("interestSaved").textContent = hasLoan ? JY.fmtUSD(saved) : "—";
+    if (hasLoan) {
+      const before = fmtMonths(base.months) + " (" + payoffDate(base.months) + ")";
+      const after = fmtMonths(plan.months) + " (" + payoffDate(plan.months) + ")";
+      if (extra > 0 && saved > 0.5) {
+        $("heroSub").textContent = "Paying " + JY.fmtUSD2(totalPayment) + " a month instead of " + JY.fmtUSD2(basePay) + " clears the loan in " + after + " instead of " + before + " — " + fmtMonths(monthsSaved) + " sooner.";
+      } else if (extra > 0) {
+        $("heroSub").textContent = "This extra payment has little effect on total interest. The loan still finishes in " + after + ".";
+      } else {
+        $("heroSub").textContent = "With the scheduled payment alone, the loan finishes in " + before + " and costs " + JY.fmtUSD(base.totalInterest) + " in interest. Add an extra monthly payment to see what it saves.";
+      }
+      $("heroPills").innerHTML =
+        "<span>Monthly payment " + JY.fmtUSD2(totalPayment) + "</span>" +
+        "<span>Total interest " + JY.fmtUSD(plan.totalInterest) + "</span>" +
+        "<span>Payoff " + payoffDate(plan.months) + "</span>";
+    } else {
+      $("heroSub").textContent = "Enter your loan details to see how much interest an extra monthly payment could save.";
+      $("heroPills").innerHTML = "";
+    }
+
+    // Stats
+    $("statPayment").textContent = hasLoan ? JY.fmtUSD2(totalPayment) : "—";
+    $("statPaymentNote").textContent = extra > 0 ? JY.fmtUSD2(basePay) + " scheduled + " + JY.fmtUSD(extra) + " extra" : "scheduled payment";
+    $("statPayoffTime").textContent = hasLoan ? fmtMonths(plan.months) : "—";
+    $("statPayoffTimeNote").textContent = hasLoan ? "Scheduled: " + fmtMonths(base.months) : "";
+    $("statPayoffDate").textContent = hasLoan ? payoffDate(plan.months) : "—";
+    $("statMonthsSaved").textContent = hasLoan ? fmtMonths(monthsSaved) : "—";
+    $("statMonthsSavedNote").textContent = hasLoan ? plan.months + " payments instead of " + base.months : "";
+    $("statInterestWith").textContent = hasLoan ? JY.fmtUSD(plan.totalInterest) : "—";
+    $("statInterestWithNote").textContent = hasLoan ? "Without extra: " + JY.fmtUSD(base.totalInterest) : "";
+    $("statTotalPaid").textContent = hasLoan ? JY.fmtUSD(plan.totalPaid) : "—";
+
+    // Comparison cards
+    if (hasLoan) {
+      const rows = [
+        { key: "base", name: "Scheduled payment", r: base, extra: 0 },
+        { key: "plan", name: "Your plan", r: plan, extra: extra },
+        { key: "plus", name: "Add $50 more", r: plus, extra: plusExtra }
+      ];
+      $("planCompare").innerHTML = rows.map(function (row) {
+        const interestSavedRow = Math.max(0, base.totalInterest - row.r.totalInterest);
+        const extraLabel = row.extra > 0 ? "Extra " + JY.fmtUSD(row.extra) + "/mo" : "No extra payment";
+        const saveText = row.key === "base"
+          ? "Baseline plan"
+          : "Saves " + JY.fmtUSD(interestSavedRow) + " and " + fmtMonths(Math.max(0, base.months - row.r.months)) + " vs scheduled";
+        const badge = row.key === "plan" ? ' <span class="badge-best">Your plan</span>' : "";
+        return '<div class="compare-card' + (row.key === "plan" ? " best" : "") + '" data-plan="' + row.key + '">' +
+          '<div class="name">' + row.name + badge + '</div>' +
+          '<div class="total" data-testid="' + row.key + '-plan-interest">' + JY.fmtUSD(row.r.totalInterest) + '</div>' +
+          '<div class="desc">total interest · ' + fmtMonths(row.r.months) + " · " + payoffDate(row.r.months) + '</div>' +
+          '<div class="desc">' + extraLabel + ' · Total paid: ' + JY.fmtUSD(row.r.totalPaid) + '</div>' +
+          '<div class="save">' + saveText + '</div></div>';
+      }).join("");
+    } else {
+      $("planCompare").innerHTML = "";
+    }
+
+    // Insight
+    const insight = $("loanInsight");
+    insight.className = "note";
+    if (!hasLoan) {
+      insight.classList.add("warn");
+      insight.textContent = amount > 0 ? "Enter a remaining term of at least 1 month to see a payoff plan." : "Enter your auto loan balance to see interest saved, months shaved off, and your payoff date.";
+    } else if (extra > 0 && saved > 0.5) {
+      insight.classList.add("ok");
+      insight.textContent = "Adding " + JY.fmtUSD(extra) + " to your " + JY.fmtUSD2(basePay) + " scheduled payment makes it " + JY.fmtUSD2(totalPayment) + " a month. That can save " + JY.fmtUSD(saved) + " in interest and pay the loan off " + fmtMonths(monthsSaved) + " sooner, in " + payoffDate(plan.months) + ".";
+    } else if (extra > 0) {
+      insight.classList.add("ok");
+      insight.textContent = "Your monthly payment is " + JY.fmtUSD2(totalPayment) + ". The extra amount changes the total cost only slightly on these terms.";
+    } else {
+      insight.classList.add("info");
+      insight.textContent = "With the scheduled payment alone, you will pay " + JY.fmtUSD(base.totalInterest) + " in interest over " + base.months + " payments. Try an extra payment above to see what it changes.";
+    }
+
+    // Balance line chart
+    const xMax = Math.max(base.months, plan.months, 1);
+    const xTicks = [];
+    for (let i = 0; i <= 4; i++) {
+      const x = Math.round(xMax * i / 4);
+      xTicks.push({ x: x, label: x === 0 ? "Now" : x + " mo" });
+    }
+    function pointsFor(r) {
+      const pts = [{ x: 0, y: amount }];
+      r.schedule.forEach(function (row) { pts.push({ x: row.month, y: Math.max(0, row.remaining) }); });
+      return pts;
+    }
+    JY.lineChart($("balanceChart"), {
+      xMax: xMax,
+      xTicks: xTicks,
+      ariaLabel: "Remaining auto loan balance by month with the scheduled payment and with the extra payment",
+      series: [
+        { name: "Scheduled payment only", color: "#94a3b8", points: pointsFor(base) },
+        { name: "With extra payment", color: "#0f766e", points: pointsFor(plan) }
+      ]
+    });
+
+    // Interest bar chart
+    JY.groupedBars($("interestChart"), {
+      labels: ["Scheduled", extra > 0 ? "Your plan" : "Your plan ($0)", "+$50 more"],
+      ariaLabel: "Total interest paid under the scheduled payment, your extra payment plan, and $50 more per month",
+      series: [{ name: "Total interest", color: "#b45309", values: [base.totalInterest, plan.totalInterest, plus.totalInterest] }]
+    });
+
+    window.__jyAuto = { base: base, plan: plan, plus: plus, basePay: basePay, extra: extra, hasLoan: hasLoan, apr: apr };
+    renderSchedule();
+  }
+
+  function renderSchedule() {
+    const s = window.__jyAuto;
+    const r = s ? s[selectedPlan] : null;
+    document.querySelectorAll(".strategy-tab").forEach(function (b) {
+      b.setAttribute("aria-pressed", b.getAttribute("data-plan") === selectedPlan ? "true" : "false");
+    });
+    $("scheduleSub").textContent = selectedPlan === "plan" ? "With extra payment" : "Scheduled payment only";
+    if (!s || !s.hasLoan || !r || !r.schedule.length) {
+      $("scheduleBody").innerHTML = '<tr><td colspan="5">No payments to show. Enter a loan balance and term to generate a schedule.</td></tr>';
+      $("scheduleNote").textContent = "Monthly rows start with next month\'s payment.";
+      $("showAllBtn").hidden = true;
+      return;
+    }
+    $("scheduleSub").textContent += " · " + fmtMonths(r.months) + " · " + r.schedule.length + " payments";
+    const limit = showAllRows ? r.schedule.length : Math.min(60, r.schedule.length);
+    $("scheduleBody").innerHTML = r.schedule.slice(0, limit).map(function (row) {
+      return "<tr><td>" + row.month + "</td><td>" + JY.fmtUSD2(row.payment) + "</td><td>" + JY.fmtUSD2(row.interest) + "</td><td>" + JY.fmtUSD2(Math.max(0, row.principal)) + "</td><td class=\"strong\">" + JY.fmtUSD2(Math.max(0, row.remaining)) + "</td></tr>";
+    }).join("");
+    $("scheduleNote").textContent = r.schedule.length > 60
+      ? "Showing " + limit + " of " + r.schedule.length + " months. CSV includes every month."
+      : "All " + r.schedule.length + " monthly payments shown. CSV includes every month.";
+    $("showAllBtn").hidden = r.schedule.length <= 60;
+    $("showAllBtn").textContent = showAllRows ? "Show first 60 months" : "Show all " + r.schedule.length + " months";
+  }
+
+  ["loanAmount", "apr", "termMonths", "extraPayment"].forEach(function (id) {
+    $(id).addEventListener("input", function () { showAllRows = false; recalc(); });
+  });
+  document.querySelectorAll("[data-term]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      $("termMonths").value = btn.getAttribute("data-term");
+      showAllRows = false;
+      recalc();
+    });
+  });
+  document.querySelectorAll("[data-extra]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      $("extraPayment").value = btn.getAttribute("data-extra");
+      showAllRows = false;
+      recalc();
+    });
+  });
+  document.querySelectorAll(".strategy-tab").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      selectedPlan = btn.getAttribute("data-plan");
+      showAllRows = false;
+      renderSchedule();
+    });
+  });
+  $("showAllBtn").addEventListener("click", function () {
+    showAllRows = !showAllRows;
+    renderSchedule();
+  });
+  $("downloadCsvBtn").addEventListener("click", function () {
+    const s = window.__jyAuto;
+    if (!s || !s.hasLoan) return;
+    const r = s[selectedPlan];
+    const rows = [["Month", "Payment", "Interest", "Principal", "Remaining Balance"]];
+    r.schedule.forEach(function (row) {
+      rows.push([row.month, row.payment.toFixed(2), row.interest.toFixed(2), Math.max(0, row.principal).toFixed(2), Math.max(0, row.remaining).toFixed(2)]);
+    });
+    JY.downloadCSV("jy-auto-loan-" + (selectedPlan === "plan" ? "extra-payment" : "scheduled") + ".csv", rows);
+  });
+
+  recalc();
+})();
+</script>
+</body>
+</html>
