@@ -178,3 +178,15 @@
 
   window.JY = { esc, num, clamp, fmtUSD, fmtUSD2, fmtNum, fmtPct, fmtCompact, niceMax, groupedBars, stackedBars, lineChart, downloadCSV };
 })();
+
+/* Cloudflare Web Analytics (무료 방문자 통계) */
+(function () {
+  try {
+    if (document.querySelector('script[data-cf-beacon]')) return;
+    var s = document.createElement('script');
+    s.type = 'module';
+    s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+    s.setAttribute('data-cf-beacon', JSON.stringify({ token: '398116b24231401b94f0855894196e9c' }));
+    document.head.appendChild(s);
+  } catch (e) {}
+})();
